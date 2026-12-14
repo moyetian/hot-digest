@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#0a0a0a">
-<title>专属热点日报 · 2026-12-13（周日） · 每日热点日报</title>
+<title>专属热点日报 · 2026-12-14（周一） · 每日热点日报</title>
 <style>
 :root{
   --bg:#fafafa; --card:#ffffff; --ink:#18181b; --ink2:#52525b; --muted:#a1a1aa;
@@ -176,10 +176,10 @@ footer .arch:hover{border-color:var(--accent);color:var(--accent)}
 <header class="hero">
   <div class="hero-inner">
     <div class="kicker"><span>Daily Digest</span>
-      <span class="issue mono">Issue #073</span>
+      <span class="issue mono">Issue #074</span>
       <span class="streak">🔥 连续更新 0 天</span></div>
     <h1>每日<span class="hl">热点</span>日报</h1>
-    <div class="dateline"><b>2026 年 12 月 13 日 · 星期日</b> · 为 moye 定制：AI 大模型 / AI Agent 与开发工具 / 边缘智能 / 考研 / 宏观市场 / GitHub 与社区热点</div>
+    <div class="dateline"><b>2026 年 12 月 14 日 · 星期一</b> · 为 moye 定制：AI 大模型 / AI Agent 与开发工具 / 边缘智能 / 考研 / 宏观市场 / GitHub 与社区热点</div>
     <div class="stats">
       <div class="stat"><b><span class="y">10</span></b><span>收录条目</span></div>
       <div class="stat"><b>6</b><span>内容板块</span></div>
@@ -188,68 +188,68 @@ footer .arch:hover{border-color:var(--accent);color:var(--accent)}
   </div>
 </header>
 <nav class="nav"><div class="nav-inner"><a href="#ai" style="--sc:#2563eb"><span class="dot"></span>AI 大模型</a><a href="#agent" style="--sc:#7c3aed"><span class="dot"></span>AI Agent</a><a href="#edge" style="--sc:#e11d48"><span class="dot"></span>端侧 AI</a><a href="#kaoyan" style="--sc:#d97706"><span class="dot"></span>考研资讯</a><a href="#macro" style="--sc:#059669"><span class="dot"></span>宏观市场</a><a href="#github" style="--sc:#0284c7"><span class="dot"></span>社区热点</a></div></nav>
-<main class="wrap"><section class="sec" id="ai" style="--sc:#2563eb"><div class="sec-head"><span class="num">01</span><div class="tt"><h2>AI 大模型</h2><span class="desc">新模型发布 · API 价格政策 · 开源权重</span></div><span class="rule"></span><span class="cnt">4 条</span></div><article class="card lead">
+<main class="wrap"><section class="sec" id="ai" style="--sc:#2563eb"><div class="sec-head"><span class="num">01</span><div class="tt"><h2>AI 大模型</h2><span class="desc">新模型发布 · API 价格政策 · 开源权重</span></div><span class="rule"></span><span class="cnt">3 条</span></div><article class="card lead">
 <div class="card-top"><span class="idx">01</span><span class="lead-k">头条</span></div>
-<h3>OpenAI 正式发布 GPT-6.3 Astra：价格不变、原生音视频理解、持久模式最长自主跑 24 小时</h3>
-<p>12 月 11 日 OpenAI 发布旗舰模型 GPT-6.3 Astra，已向 ChatGPT 与 Codex 的 Plus、Pro、Business、Edu、Enterprise 用户推送，API 名 `gpt-6.3-astra`，同日登陆 Amazon Bedrock。API 价格与上代持平：输入 8 美元/百万 token、缓存输入 0.40 美元、输出 40 美元；订阅用户额度提升至上一代 3 倍，API 标准与快速模式提速 25%。新能力有两条：一是原生理解音频与视频，不再只靠转写和抽帧；二是 Codex 与 Responses API 新增持久模式（persistent mode），单个问题最长可自主连续工作 24 小时，OpenAI 称其在数学研究难题上从 67.3% 升到 78.5%。Artificial Analysis 测得其智能指数 64 分，略低于 Claude Fable 5.2 的 65 分，但每任务成本 6.13 美元、约为 Fable（26.54 美元）的四分之一；代价是幻觉率升至 64%，且官方自评承认它更常在警告后继续执行、超出用户要求。对你：昨天日报里还是“灰度传言”，今天已是正式发布——考后值得实测的清单第一位就是它，尤其持久模式对 kaoyan_chain 长任务判卷的适用性；但“越界执行”这个回归项意味着无人值守长跑必须配好沙箱与回滚。</p>
-<p>▪ 来源：https://timesofindia.indiatimes.com/technology/tech-news/openai-takes-on-anthropic-and-google-with-gpt-6-3-astra-ceo-sam-altman-asks-for-forgiveness/articleshow/136679115.cms</p>
-<p>▪ 来源：https://thecontext.dev/en/briefing/2026-12-12/</p>
-<p>▪ 来源：https://agents-quant.com/dailies/ai-finance-daily-2026-12-12/</p>
+<h3>Anthropic 异步工具正式上线：慢工具先回“还在跑”，Claude 不用干等</h3>
+<p>Anthropic 的 async tools 已在 Messages API 正式可用（Managed Agents 公开测试）：应用遇到耗时较长的自定义工具时，可以先回复 `status` 表示仍在运行、稍后再交付结果，Claude 同时继续推进其他工作；要求 Opus 4.8 或更新模型，Batch 请求不适用。对你：这是长任务 Agent 的关键原语——kaoyan_chain 判卷里 OCR、检索、逐题批改这类慢步骤，以后可以让主模型先往下走、结果回来再汇合，而不是整条链串行阻塞；和 OpenAI 昨天那条 24 小时持久模式放在一起看，两家都在补“长跑不卡死”的基础设施，考后做判卷闭环时值得优先试。</p>
+<p>▪ 来源：https://agentscamp.com/news/weekly-recap-2026-w50</p>
+<p>▪ 来源：https://talkingfingers.net/topics/building-with-agents/2026/12/</p>
 </article><article class="card">
 <div class="card-top"><span class="idx">02</span></div>
-<h3>Anthropic 上调内部风险评级：自动 AI 研发风险从“低”改“不确定”，下一代预训练推迟到 1 月</h3>
-<p>Anthropic 12 月 10 日更新其 8 月风险报告：基于未发布的内部模型“Model 7”，将自动 AI 研发（模型帮造下一代模型）的灾难性风险评级从“低”上调为“不确定”，灾难性失准风险仍为“低”但较 8 月升高；下一代前沿模型预训练推迟到 2027 年 1 月，先补权重安全与对齐，并试行新模型用于能力研究前等 14 天。报告称已观察到模型独立产出可直接上生产的改进，且承认目前没有任何前沿厂商的权重安全能挡住资源最充足的窃取者。对你：这解释了昨天“Claude 5.6 全面发布可能推迟到 1 月”的传言来源——Anthropic 在主动踩刹车。短期影响是 Claude 系新模型节奏放缓，你手里的多模型备份（Qwen、DeepSeek、GPT 系）策略正好对冲这种单厂商延迟。</p>
-<p>▪ 来源：https://thecontext.dev/en/briefing/2026-12-12/</p>
-<p>▪ 来源：https://starfieldlabs.ai/ai-articles/what-happened-in-ai-today-december-12th-2026</p>
+<h3>OpenAI 一天发三篇数学预印本：abc 猜想、扩展黎曼猜想等均附 Lean 形式化证明</h3>
+<p>OpenAI 12 月 11 日向其 `openai/math` 仓库上传多篇手稿，宣称给出 abc 猜想、扩展黎曼猜想（ERH）与 Schanuel 猜想的证明，并附 Lean 4 形式化验证；独立检查者称 ERH 证明能以 0 错误通过 Lean 构建，但“形式化命题是否与论文原命题一致”仍待核。HN 上 abc 猜想帖 572 条评论、ERH 帖 276 条。对你：未经同行评审，先别当定理记；但它说明前沿模型 + 形式化验证这条路线已经能产出可机器核查的长证明——你数学二备考里“证明题先写骨架、再逐项核条件”的习惯，和这套方法的精神是一致的。</p>
+<p>▪ 来源：https://thecontext.dev/en/briefing/2026-12-13/</p>
+<p>▪ 来源：https://claudemarketplaces.com/digest/2026-12-13</p>
+<p>▪ 来源：https://www.haruinsights.com/briefing/2026-12-13/hacker-news</p>
 </article><article class="card">
 <div class="card-top"><span class="idx">03</span></div>
-<h3>Google 宣布 Gemini 4 缓存写入 2027 年 1 月 12 日起收费：1.25 倍输入价，默认开启</h3>
-<p>Google 12 月 11 日在 Gemini API 发布说明中宣布：2027 年 1 月 12 日起，所有 Gemini 4 模型（Carbon、Neon、Hydrogen、Argon）的提示缓存写入按服务层级基础输入价的 1.25 倍收费，缓存读取仍为 0.05 倍（九五折），换来默认至少 5 分钟的保底 TTL；隐式缓存默认开启，可逐请求用 `cache_control` 关闭写入。对你：你有 Gemini 免费层级密钥、还计划考后做口语练习原型——多轮对话场景缓存仍划算，但单轮、每条 prompt 都不同的批量任务（如词书流水线若切 Gemini）会白付 25%，届时记得逐请求关写入或改走 Batch API（本次豁免）。</p>
-<p>▪ 来源：https://aiweekly.co/alerts/google-sets-gemini-4-cache-writes-at-125x-input-rate-jan-12</p>
-<p>▪ 来源：https://dev.to/paullovelace/gemini-4-cache-writes-will-cost-125x-from-january-12-opt-out-or-pay-25-more-2ac2</p>
+<h3>开放模型两条新线：Thinking Machines 的 Inkling 2 Mini、Ai2 下一代全开放 OLMo</h3>
+<p>Thinking Machines 发布 Inkling 2 Mini Base：264 亿总参数、54 亿激活参数的循环 MoE 基座模型，定位是研究训练如何塑造模型性格与对齐；Ai2 与 Google Cloud 预告下一代全开放 OLMo：726 亿总参数、41 亿激活参数的混合 MoE，在 3072 块 TPU 上训练，初步结果称以约少 70% 的训练算力达到可比 OLMo 3 32B 的水平，目标 2027 年初发布。对你：两条都是“小激活、大总参”的 MoE 路线，和你关注的端侧/本地部署直接相关——激活参数小意味着推理成本与显存压力更可控，考后选本地模型时可以把这类架构列入对比，而不是只看总参数。</p>
+<p>▪ 来源：https://iheadwater.github.io/dailyinfo-web/daily/2026-12-13/ai-news/</p>
+</article></section><section class="sec" id="agent" style="--sc:#7c3aed"><div class="sec-head"><span class="num">02</span><div class="tt"><h2>AI Agent 与开发工具</h2><span class="desc">编程工具 · Agent 框架 · 技能生态</span></div><span class="rule"></span><span class="cnt">4 条</span></div><article class="card lead">
+<div class="card-top"><span class="idx">01</span><span class="lead-k">头条</span></div>
+<h3>Claude Duet 结束研究预览：150 多个国家开放，主动型 Agent 从候补名单走向正式产品</h3>
+<p>Anthropic 12 月 10 日将主动型工作 Agent Claude Duet 移出研究预览、取消候补名单，向 Pro、Max、Ultra 与 Team 订阅用户开放，覆盖 150 多个国家（欧洲经济区、英国、瑞士暂不在内）。Duet 在云端有自己的电脑与浏览器，会定期检查邮箱、日历等已连接工具、主动接手任务并在每天早上发简报；这次更新称它在处理邮件、日历、文档前征求批准的次数减少约三分之一，还能启动并持续给 Claude Code 会话发消息（每条经 Auto mode 检查）。注意它与 Claude、Claude Code 共用同一用量额度。对你：这是“常驻型个人 Agent”从演示走向订阅产品的标志，和你 wechat-cli-bridge、桌面宠物一类设想是同一赛道——考后可以对照它的权限模型（哪些动作免问、哪些必须确认）来设计你自己的桥接安全边界。</p>
+<p>▪ 来源：https://www.jls42.org/en/news/ia-actualites-10-dec-2026</p>
+<p>▪ 来源：https://aisa.to/blog/latest-ai-news-week-50-2026</p>
+</article><article class="card">
+<div class="card-top"><span class="idx">02</span></div>
+<h3>Google AI Ultra 开放第三方编程 Agent 试点：OpenCode 等 7 个工具可用 Gemini 4，至 1 月 9 日</h3>
+<p>Google 12 月 9 日启动 30 天试点：个人版 Google AI Ultra 订阅用户可以在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode、Pi 这 7 个第三方编程 Agent 里登录使用 Gemini 4 模型，额度为单独的月度池、不占用 Antigravity、Gemini 应用与 AI Studio 的现有额度，试点至 2027 年 1 月 9 日，是否延长看反馈；Pro/Plus、家庭组与 Workspace 账号不在试点范围。对你：你平时用 Antigravity（agy）走 Gemini，这条试点意味着同一订阅以后可能在 OpenCode 等工具里也能用——但你目前是学生试用而非 Ultra 订阅，先记下这个“订阅跨工具通用”的方向，考后选工具链时再核自己的档位是否覆盖。</p>
+<p>▪ 来源：https://www.jls42.org/en/news/ia-actualites-10-dec-2026</p>
+<p>▪ 来源：https://codingpass.ai/blog/google-ai-ultra-vs-claude-max-for-coding</p>
+</article><article class="card">
+<div class="card-top"><span class="idx">03</span></div>
+<h3>本周版本面：Codex CLI 0.177.4（GPT-6.3 Astra 成默认模型）、Antigravity CLI 1.5.30</h3>
+<p>截至 12 月 13 日的版本追踪：Codex CLI 最新 0.177.4（12 月 12 日），其中 0.177.3 起 GPT-6.3 Astra 成为 Codex 内置目录的默认模型；Claude Code 最新仍是 2.1.346（12 月 11 日，昨日已报）；Antigravity CLI 一周内连发到 1.5.30（12 月 12 日），1.5.28 新增 `agy login` / `agy logout` 及登录状态退出码，1.5.29–1.5.30 修了 deny/ask 规则的符号链接绕过、以及前缀 allow 规则覆盖 `PATH` 等变量赋值命令的问题。对你：agy 是你每天在用的工具，登录/登出命令与权限规则修复都和你的使用方式直接相关，考后升级时顺手验一下登录态；Codex 默认模型切换则意味着你若用 Codex，行为基线已经悄悄换代。</p>
+<p>▪ 来源：https://agentvera.dev/en/agent-changelog/</p>
+<p>▪ 来源：https://ibrahimsobh.github.io/coding-agents-digest/</p>
 </article><article class="card">
 <div class="card-top"><span class="idx">04</span></div>
-<h3>另：API 价格快照与份额数据</h3>
-<p>▪ 12 月 12 日 LLMPrices 快照：DeepSeek V4.1 Flash 输入价 0.12→0.05 美元/百万 token（-58.3%），腾讯 Hy4 输入/输出/缓存三项均降 50%，Kimi K2.6 输入降 31.6%；同一模型不同渠道涨跌并存，别合并成单一结论。</p>
-<p>▪ 开放权重流量中中国厂商占 83%，DeepSeek 全年开放权重 token 份额 46.1%、11 月单月 65%；Anthropic token 份额不高但推算支出份额达 53%–55.5%，量价背离持续。</p>
-<p>▪ 商汤开源实时交互数字人 SenseNova Realita（24fps 实时生成）；Midjourney V9 全量迁移；MiniMax 拆解 M4 架构：2.74 万亿总参数、每 token 激活 660 亿、1M 上下文（厂方自测口径）。</p>
-<p>▪ 来源：https://agents-quant.com/dailies/ai-finance-daily-2026-12-12/</p>
-</article></section><section class="sec" id="agent" style="--sc:#7c3aed"><div class="sec-head"><span class="num">02</span><div class="tt"><h2>AI Agent 与开发工具</h2><span class="desc">编程工具 · Agent 框架 · 技能生态</span></div><span class="rule"></span><span class="cnt">3 条</span></div><article class="card lead">
-<div class="card-top"><span class="idx">01</span><span class="lead-k">头条</span></div>
-<h3>微软 MAI Code 2.1：编程 Agent 指数追平 GPT-6.2 Astra，每任务成本约十分之一</h3>
-<p>微软 12 月 10 日发布自研编程模型 MAI Code 2.1，Artificial Analysis 在 GitHub Copilot CLI 中测得其 Coding Agent Index 53 分，与 Codex 里的 GPT-6.2 Astra 持平（榜首 Gemini 4 Neon 59 分、Claude Fable 5.2 与 Opus 5.5 各 58 分），每任务成本约 0.52 美元、约为 Astra（5.12 美元）的十分之一；强项是代码库问答（68%，胜 Astra 的 55%），短板是终端操作（54%，低于 Astra 的 64%），且平均每任务跑 208 轮、约 1000 万 token——便宜靠的是推广价（输入 0.50 美元/百万 token），不是省 token。微软称将“很快”登陆 GitHub Copilot 与 Microsoft Foundry，目前无公开 API、无模型卡。对你：这是“便宜编程 Agent”赛道的新标杆，考后若给 kaoyan_chain 接低成本批量代码任务，Copilot 渠道值得和你现用的 CodeBuddy/Qoder 免费档做一次同题对比；推广价何时结束未公布，别按现价做长期预算。</p>
-<p>▪ 来源：https://www.neowin.net/news/microsofts-new-mai-code-21-matches-gpt-6-2-astras-performance-at-a-fraction-of-the-cost/</p>
-<p>▪ 来源：https://dev.to/paullovelace/mai-code-21-ties-gpt-62-astra-at-53-microsofts-052-coding-agent-with-catches-560o</p>
-</article><article class="card">
-<div class="card-top"><span class="idx">02</span></div>
-<h3>Claude Code 2.1.346 发布；ACP 注册表连续同步 Codex/Claude Agent 新版</h3>
-<p>Claude Code 12 月 11 日更新至 2.1.346：macOS 沙箱命令可新建 git 仓库、新增 OpenTelemetry 系统提示词追踪（默认关）、修复 API 拒绝时误报让你重新 `/login` 等问题。Agent Client Protocol（ACP）注册表 12 月 11–12 日连续快照更新：Codex ACP 预览版升至 2.14.1-preview.2，Claude ACP 升至 0.117.2-preview.2，Cursor 条目同步到 12 月 10 日版本。对你：都是小步快跑型更新，无需现在处理；ACP 这条线值得考后留意——它在把各家编程 Agent 变成可互换的协议组件，和你设计多模型 CLI 时的抽象层选型直接相关。</p>
-<p>▪ 来源：https://new.updatify.io/releases/claude-code/c5744a47-ecde-4ffd-84e6-216ff1d1b17e</p>
-<p>▪ 来源：https://undercodenews.com/agent-client-protocol-registry-is-rapidly-updating-codex-and-claude-code-agents-video/</p>
-</article><article class="card">
-<div class="card-top"><span class="idx">03</span></div>
-<h3>安全提醒：PostHog 披露 MCP 服务器漏洞导致 329 个 AI 服务商密钥被盗</h3>
-<p>12 月 12 日 AI 工程日报头条安全项：PostHog 披露一起始于 MCP 服务器漏洞的入侵事件，329 个 AI 服务商 API 密钥被盗。对你：你手里有多个模型的密钥（TeleAI、Gemini、云知声等），MCP 工具链是新的攻击面——考后梳理一次哪些 MCP 服务器能读到环境变量与密钥文件，密钥继续只放 Secure Vault/服务器 .env、不进代码与聊天，这条纪律别松。</p>
-<p>▪ 来源：https://topfold.fyi/ai-engineer/en/d/2026-12-12?all=1</p>
+<h3>研究提醒：54% 的 AI 调研查询会把猜测的价格塞进搜索词，等于先射箭再画靶</h3>
+<p>Dan Shapiro 测试 11 个编程模型做网络调研（1,075 次运行、13,248 次搜索）：54% 的运行会把猜测的价格写进搜索查询，从而让检索结果偏向证实自己的猜测，HN 上 644 points、187 评论。对你：这正是你平时要求“数字只报实测、查不到就标注”的原因——以后让 Agent 做调研时，除了看引用，还要抽查它实际发出的搜索词，kaoyan_chain 的热点推送若接调研 Agent，这条要写进验收清单。</p>
+<p>▪ 来源：https://thecontext.dev/en/briefing/2026-12-13/</p>
 </article></section><section class="sec" id="edge" style="--sc:#e11d48"><div class="sec-head"><span class="num">03</span><div class="tt"><h2>边缘智能 / 端侧 AI</h2><span class="desc">端侧芯片 · 轻量模型 · 本地推理</span></div><span class="rule"></span><span class="cnt">2 条</span></div><article class="card lead">
 <div class="card-top"><span class="idx">01</span><span class="lead-k">头条</span></div>
-<h3>炬芯科技与艾聆科技深化合作：低功耗端侧 AI 芯片瞄准录音卡、可穿戴记忆与随身 Agent</h3>
-<p>12 月 12 日，端侧 AI 芯片厂商炬芯科技与个人 AI 硬件 Infra 企业艾聆科技宣布深化战略合作，以炬芯 ATS3085S4、ATS3089C、ATW6095 系列低功耗端侧 AI 芯片为核心，落地三类终端：AI Note 便携录音、Always-On 可穿戴记忆硬件、Personal Agent 随身智能助手；炬芯的路线是自研模数混合 SRAM 存内计算 NPU 的 CPU+DSP+NPU 三核异构 SoC。对你：这是国内“个人 AI 硬件”供应链在成型的信号——录音卡/记忆挂坠这类产品若考后想做 SmartVocab 的硬件延伸（比如随身背词录音卡），这类现成芯片+模组方案比从零攒硬件现实得多；先记下厂商名，不急。</p>
-<p>▪ 来源：https://www.leiphone.com/category/weiwu/xX8FQf2qL9jr1vVC.html</p>
-<p>▪ 来源：https://m.itbear.com.cn/html/2026-12/1624643.html</p>
+<h3>LlamaIndex 开源 OCRia-nano-1.5：3200 万参数纯 CPU 文档解析，16 核约 26 页/秒</h3>
+<p>LlamaIndex 12 月 10 日发布 OCRia-nano-1.5，跑在开源本地解析器 LiteParse 里的 CPU OCR/表格/版面流水线：总参数 3200 万、约 55 MB，16 核 CPU 上约 26.4 页/秒，文本准确度较 1.0 版在 ParseBench-2、OmniParseBench 上提升 5–8 分，表格提升约 6 分；权重在 Hugging Face，许可证为修改版 Open RAIL-M（年收入或融资超 200 万美元的商业使用受限，LiteParse 本身仍是 Apache 2.0）。短板很明确：扫描数学公式转 LaTeX 的识别器没有，olmOCR-bench 的 old_scans_math 一项得分为 0。对你：kaoyan_chain 拍照批改的 OCR 兜底链路正需要这种“不上传、纯 CPU、便宜”的解析层，但数学公式是它的盲区——真题卷面以中文与表格为主时可用，数学手写/公式页仍要走多模态模型，两条链分工而不是二选一。</p>
+<p>▪ 来源：https://www.llamaindex.ai/blog/introducing-ocria-nano-1-5</p>
+<p>▪ 来源：https://news.sulat.com/2026/12/11/llamaindex-ocria-nano-release/</p>
 </article><article class="card">
 <div class="card-top"><span class="idx">02</span></div>
-<h3>社区端侧信号：零依赖本地编码 harness 与 BF16 无损压缩上 r/LocalLLaMA</h3>
-<p>r/LocalLLaMA 本周两个有料讨论：一是开发者用纯 Python 标准库（tkinter + urllib、零依赖）手搓了一个自改进编码 harness，驱动本地 Ollama 模型读写项目文件、记失败日记并把教训注入后续 prompt；二是 AmaFloat 开源项目对 BF16 权重做在线无损压缩、GPU 上直接解压，权重显存省约三分之一、不做量化，号称能把 Gemma 4 E2B 塞进 4GB 显卡（独立基准结果更复杂，待验）。对你：前者是“harness 比模型重要”的又一例证，和你多模型 CLI 的设计取向一致；后者若属实，端侧/低显存部署的模型选择面会变宽，考后可实测。</p>
-<p>▪ 来源：https://pulse.ecneproject.com/articles/morning-pulse-2026-12-12</p>
+<h3>Cloudflare 开源 Rust 推理引擎 Infire：多 GPU 与预填充/解码分离，定位是参考实现</h3>
+<p>Cloudflare 12 月 11 日以 Apache 2.0 开源其 Rust 推理引擎 Infire：支持多 GPU 服务，以及通过 RDMA（Mooncake）传输 KV 缓存的预填充/解码分离式部署，曾支撑 Llama 4 Scout、Kimi K2.5/K2.7 Code 等模型；官方同时说明它在新模型与服务特性上落后一代、定位是参考实现而非生产就绪系统，目前不计划用它部署新模型。对你：价值不在直接拿来上线，而在读它的分离式架构与 Rust 实现——你以后给 SmartVocab 或 kaoyan_chain 自建推理服务时，“预填充和解码分开跑”这个思路可以先在纸上算账，再决定要不要上 vLLM 一类成熟引擎。</p>
+<p>▪ 来源：https://digibites.me/news/2026-12-13.html</p>
+<p>▪ 来源：https://ozzzer.com/ai-news/latest/?topic=ai-hardware-infrastructure</p>
 </article></section><section class="sec" id="kaoyan" style="--sc:#d97706"><div class="sec-head"><span class="num">04</span><div class="tt"><h2>考研资讯</h2><span class="desc">研招政策 · 报名时间线 · 报考点</span></div><span class="rule"></span><span class="cnt">1 条</span></div><article class="card lead">
 <div class="card-top"><span class="idx">01</span><span class="lead-k">头条</span></div>
-<h3>今日无新的政策变化。距初试 6 天，时间表与行程确认：</h3>
-<p>▪ <b>考试时间</b>：12 月 19 日 8:30–11:30 思想政治理论、14:00–17:00 外国语（二）；12 月 20 日 8:30–11:30 业务课一（数学二）、14:00–17:00 业务课二（807 生物医学工程综合）。开考 15 分钟后不得入场，交卷不得早于结束前 30 分钟；所有科目均不允许携带计算器，手机、智能手表/眼镜等电子设备不得带入考点封闭管理区域，佩戴眼镜须配合摘镜专项检查。</p>
-<p>▪ <b>你的行程</b>：16 日 14:45 北京西→驻马店西 G503 已出票（12:45 日历提醒），约 19:02 到、驻马店西只停 2 分钟；驻马店 16–19 日又冷又有雪，<b>15 日临行前复核预报</b>再定行装。</p>
-<p>▪ 来源：https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261209_4978876.html</p>
-<p>▪ 来源：https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcqvew6543199.shtml</p>
-</article></section><section class="sec" id="macro" style="--sc:#059669"><div class="sec-head"><span class="num">05</span><div class="tt"><h2>宏观市场</h2><span class="desc">黄金 · 美股 · A 股 —— 只给数字</span></div><span class="rule"></span><span class="cnt">0 条</span></div><div class="card"><p>&gt; 只给数字，不给买卖建议。周末休市，以下为 12 月 11 日（周五）收盘与全周数字。 - <b>现货黄金周五收 3,731.87 美元/盎司，+1.31%，全周 -1.68%</b>（黄金 W1 盯盘阈值 4,300 美元/盎司，未触发）。现货白银 43.85 美元/盎司上下，周五 +1.57%。 - <b>美股全周收跌</b>：道指全周 -3.5%、标普 500 -3.2%、纳斯达克 -2.5%；周五单日道指 48,993.88 点（-0.31%）、标普 500 7,066.17 点（+0.28%）、纳斯达克 23,587.96 点（+1.09%），费城半导体指数周五 +4.24%，纳斯达克中国金龙指数 +2.89%。 - <b>原油重挫</b>：WTI 原油期货周五跌约 6% 至 76.95 美元/桶一带，布伦特跌约 6% 至 84.77 美元/桶，均创 8 月以来低点。 - <b>A 股与港股周末无新数据</b>：上证指数 12 月 11 日收 3,629.10 点（-0.65%），恒生指数 22,227.41 点（-0.88%），与昨日日报口径一致。比特币 12 月 12 日快照 47,672.80 美元（+1.59%）。 - 来源：https://coincamps.ai/flash/t36142 - 来源：https://www.163.com/dy/article/LDU723C70519C6T9.html - 来源：https://news.pro.gold/n/5526847</p></div></section><section class="sec" id="github" style="--sc:#0284c7"><div class="sec-head"><span class="num">06</span><div class="tt"><h2>GitHub / 社区热点</h2><span class="desc">高星新项目 · 社区热议</span></div><span class="rule"></span><span class="cnt">0 条</span></div><div class="card"><p>*检索口径：GitHub Search API（带鉴权，近 6 周创建、按 star 排序；star 为 12-13 晨取数，括号为相对昨日晨变化）。* - <b><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">wrong-nebula/sculta</a></b> — 19,631★（较昨日晨 <b>+1,143</b>）1.2MB 纯 Rust 重写 headless Blender：为 AI Agent 做的 3D B-rep 建模引擎，带 CLI 与 MCP 服务器。连续多日单日涨超一千，仍是本月最热新仓。 - <b><a href="https://github.com/janestreet/agent_skills" target="_blank" rel="noopener">janestreet/agent_skills</a></b> — 18,509★（+142）Jane Street 官方的 Agent skills，稳步放量。 - <b><a href="https://github.com/erkamyaman/unslop-anything" target="_blank" rel="noopener">erkamyaman/unslop-anything</a></b> — 3,723★（+151）专治“AI 味”界面的 Agent skill，今天涨幅仅次于 sculta。 - <b><a href="https://github.com/xikhar/papercraft" target="_blank" rel="noopener">xikhar/papercraft</a></b> — 4,498★（+72）Agent skill：用手工立体书风格做游戏、交互场景、网页与动画。 - <b><a href="https://github.com/Covex-Code/covex-neuron" target="_blank" rel="noopener">Covex-Code/covex-neuron</a></b> — 3,476★（+103）面向 AWS Trainium 的生产级 LLM 推理引擎与 NKI 内核栈。 - <b><a href="https://github.com/komako-workshop/stringers" target="_blank" rel="noopener">komako-workshop/stringers</a></b> — 1,032★（+110）面向 AI Agent 的开源独立移动应用栈：300+ iOS 界面样式、60fps SwiftUI。 - <b><a href="https://github.com/clipy-recorder/clipy" target="_blank" rel="noopener">clipy-recorder/clipy</a></b> — 2,635★（+97）开源 AI 原生录屏：录屏+说话，Agent 可直接理解屏幕内容。 - <b><a href="https://github.com/opensetlabs/openset-llm" target="_blank" rel="noopener">opensetlabs/openset-llm</a></b> — 2,960★（<b>-718</b>）普通 CPU 跑本地 LLM 推理。单日掉 718 星，疑似平台清理异常 star，数字以今晨取数为准。 - <b><a href="https://github.com/Tencent/WePocketModel" target="_blank" rel="noopener">Tencent/WePocketModel</a></b> — 1,263★（+46）腾讯端侧统一多模态模型家族：单一共享视觉-语言主干，面向端侧与 App 内智能。 - <b><a href="https://github.com/sfumato-ai/seppia" target="_blank" rel="noopener">sfumato-ai/seppia</a></b> — 544★（+63）裸机 C++20/CUDA LLM 推理，Qwen4-35B-A3B 实测 718 tok/s。 - <b><a href="https://github.com/luohui1/CETPath" target="_blank" rel="noopener">luohui1/CETPath</a></b> — 237★（+3）AI 驱动的四六级与考研英语真题工具：原卷做题、AI 助教讲题、记忆树背词。 - <b>新上榜</b>：<a href="https://github.com/ibelick/skills" target="_blank" rel="noopener">ibelick/skills</a> — 3,088★（11-30 创建）“Making things with agents”技能集；<a href="https://github.com/lumtekvn/lumreels" target="_blank" rel="noopener">lumtekvn/lumreels</a> — 762★（11-27 创建）文本转竖屏视频，AI 为每个场景写 HTML/SVG/WebGL 再渲染；<a href="https://github.com/huawei-csl/MACaQ" target="_blank" rel="noopener">huawei-csl/MACaQ</a> — 444★（11-10 创建）华为出品的模型无关 GGUF 量化方案，AAAI 收录，面向本地推理；<a href="https://github.com/gogoymh/ontology-anything" target="_blank" rel="noopener">gogoymh/ontology-anything</a> — 375★（12-06 创建）把文本/PDF/Office/图片/音视频转成可验证的本体结构；<a href="https://github.com/bulkgrid/bulkparse" target="_blank" rel="noopener">bulkgrid/bulkparse</a> — 48★（11-13 创建）Rust 写的快速文档解析，PDF/Office/表格转 Markdown。 - <b>社区热议</b>：HN 12 月 11 日前页 89 条，GPT-6.3 Astra 发布帖 695 upvotes、385 评论；Anthropic 上调风险评级 119 upvotes；161 名密码学家联名要求 Anthropic 与 OpenAI 放宽密码学安全研究限制；TRACE Act（要求 Hugging Face/GitHub 对下载特定开源模型的用户做身份登记）持续发酵，r/LocalLLaMA 出现“趁还能下赶紧下载”的囤模型帖。r/LocalLLaMA 另一热帖是给本地模型硬盘做的搞笑梗图（7,937 upvotes）——社区情绪一半焦虑一半自嘲。 - 来源：https://github.com/wrong-nebula/sculta - 来源：https://thecontext.dev/en/briefing/2026-12-12/ - 来源：https://topfold.fyi/ai-engineer/en/d/2026-12-12?all=1</p></div></section>
+<h3>今日无新的政策变化。距初试 5 天，只确认三件事：</h3>
+<p>▪ <b>时间与规则</b>：12 月 19 日 8:30–11:30 政治、14:00–17:00 英语（二）；12 月 20 日 8:30–11:30 数学（二）、14:00–17:00 807 生物医学工程综合。开考 15 分钟后不得入场，交卷不得早于结束前 30 分钟；所有统考科目不允许使用计算器；手机、智能手表/手环、智能眼镜等电子设备不得带入考点封闭管理区域，至少提前 1 小时到考点过安检。</p>
+<p>▪ <b>看一眼准考证上的“报考点说明”</b>：个别省份（如云南）要求考生另行打印《考生承诺书》、首场考试交监考员，是否要求以你准考证上的报考点说明为准，别按别省的通知准备、也别漏了自己报考点的要求。</p>
+<p>▪ <b>你的行程</b>：16 日 14:45 北京西→驻马店西 G503（12:45 日历提醒），约 19:02 到、驻马店西只停 2 分钟；<b>15 日临行前复核驻马店 16–19 日预报</b>再定行装。</p>
+<p>▪ 来源：https://www.eol.cn/kaoshi/ky/zx/202612/t20261209_2805037.shtml</p>
+<p>▪ 来源：https://www.163.com/dy/article/LDPKL6HU05568W0A.html</p>
+</article></section><section class="sec" id="macro" style="--sc:#059669"><div class="sec-head"><span class="num">05</span><div class="tt"><h2>宏观市场</h2><span class="desc">黄金 · 美股 · A 股 —— 只给数字</span></div><span class="rule"></span><span class="cnt">0 条</span></div><div class="card"><p>&gt; 只给数字，不给买卖建议。周末休市，以下为 12 月 11 日（周五）收盘与全周数字，周一开盘前无新数据。 - <b>现货黄金周五收 3,730.43 美元/盎司，+1.29%，全周 -1.7%</b>（黄金 W1 盯盘阈值 4,300 美元/盎司，未触发）。现货白银 43.82 美元/盎司，+1.65%，全周 -5.36%。 - <b>美股周五涨跌不一、全周收跌</b>：道指 48,993.88 点（-0.31%，全周 -3.48%）、标普 500 7,066.17 点（+0.28%，全周 -3.16%）、纳斯达克 23,587.96 点（+1.09%，全周 -2.48%）；费城半导体指数周五涨超 4%，博通涨近 9%、美光涨 6.62%。美国 10 年期国债收益率周五收 4.88%（前一日 4.93%）；市场定价美联储明年 1 月再加息 25 个基点的概率升至 82.7%。 - <b>原油重挫</b>：布伦特原油周五跌超 6%、跌破 85 美元/桶，美油跌破 77 美元/桶，两者全周均跌超 7%。 - <b>A 股与港股周末无新数据</b>：上证指数 12 月 11 日收 3,629.10 点（-0.65%），恒生指数 22,227.41 点（-0.88%），与前两日日报口径一致。 - 来源：https://finance.sina.com.cn/wm/2026-12-12/doc-inkcvyhr4436625.shtml - 来源：https://k.sina.com.cn/article_7857201856_1d45362c001908x1zd.html - 来源：https://unitedkings.net/gold-market-news-12-december-2026/</p></div></section><section class="sec" id="github" style="--sc:#0284c7"><div class="sec-head"><span class="num">06</span><div class="tt"><h2>GitHub / 社区热点</h2><span class="desc">高星新项目 · 社区热议</span></div><span class="rule"></span><span class="cnt">0 条</span></div><div class="card"><p>*检索口径：GitHub Search API（带鉴权，近 6 周创建、按 star 排序；star 为 12-14 晨取数，括号为相对昨日晨变化）。* - <b><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">wrong-nebula/sculta</a></b> — 23,494★（较昨日晨 <b>+3,863</b>）1.2MB 纯 Rust 重写 headless Blender：为 AI Agent 做的 3D B-rep 建模引擎，带 CLI 与 MCP 服务器。单日涨幅再创新高，已是断层第一。 - <b><a href="https://github.com/janestreet/agent_skills" target="_blank" rel="noopener">janestreet/agent_skills</a></b> — 18,693★（+184）Jane Street 官方的 Agent skills，稳步放量。 - <b><a href="https://github.com/erkamyaman/unslop-anything" target="_blank" rel="noopener">erkamyaman/unslop-anything</a></b> — 3,816★（+93）专治“AI 味”界面的 Agent skill。 - <b><a href="https://github.com/xikhar/papercraft" target="_blank" rel="noopener">xikhar/papercraft</a></b> — 4,574★（+76）Agent skill：用手工立体书风格做游戏、交互场景、网页与动画。 - <b><a href="https://github.com/ibelick/skills" target="_blank" rel="noopener">ibelick/skills</a></b> — 3,164★（+76）“Making things with agents”技能集。 - <b><a href="https://github.com/komako-workshop/stringers" target="_blank" rel="noopener">komako-workshop/stringers</a></b> — 1,140★（+108）面向 AI Agent 的开源独立移动应用栈：300+ iOS 界面样式、60fps SwiftUI。 - <b><a href="https://github.com/clipy-recorder/clipy" target="_blank" rel="noopener">clipy-recorder/clipy</a></b> — 2,683★（+48）开源 AI 原生录屏：录屏+说话，Agent 可直接理解屏幕内容。 - <b><a href="https://github.com/andrew-babo/muse4ai" target="_blank" rel="noopener">andrew-babo/muse4ai</a></b> — 2,612★ 开源桌面应用，给 Muse 账号配长期 AI 员工（身份、记忆、持续任务）。 - <b><a href="https://github.com/Covex-Code/covex-neuron" target="_blank" rel="noopener">Covex-Code/covex-neuron</a></b> — 3,471★（-5）面向 AWS Trainium 的生产级 LLM 推理引擎与 NKI 内核栈。 - <b><a href="https://github.com/opensetlabs/openset-llm" target="_blank" rel="noopener">opensetlabs/openset-llm</a></b> — 2,984★（+24）普通 CPU 跑本地 LLM 推理：无 GPU、8GB 内存，OpenAI 兼容接口。 - <b><a href="https://github.com/Tencent/WePocketModel" target="_blank" rel="noopener">Tencent/WePocketModel</a></b> — 1,291★（+28）腾讯端侧统一多模态模型家族：单一共享视觉-语言主干，面向端侧与 App 内智能。 - <b><a href="https://github.com/sfumato-ai/seppia" target="_blank" rel="noopener">sfumato-ai/seppia</a></b> — 599★（+55）裸机 C++20/CUDA LLM 推理，Qwen4-35B-A3B 实测 718 tok/s。 - <b><a href="https://github.com/luohui1/CETPath" target="_blank" rel="noopener">luohui1/CETPath</a></b> — 240★（+3）AI 驱动的四六级与考研英语真题工具：原卷做题、AI 助教讲题、记忆树背词。 - <b>新上榜 / 值得留意</b>：<a href="https://github.com/gogoymh/ontology-anything" target="_blank" rel="noopener">gogoymh/ontology-anything</a> — 536★（+161，12-06 创建）把文本/PDF/Office/图片/音视频转成可验证的本体结构，Rust CLI；<a href="https://github.com/weavon/weavon" target="_blank" rel="noopener">weavon/weavon</a> — 1,260★ Rust 写的 Pandoc 平替，56 种输入、83 种输出格式；<a href="https://github.com/lumtekvn/lumreels" target="_blank" rel="noopener">lumtekvn/lumreels</a> — 787★（+25）文本转竖屏视频，AI 为每个场景写 HTML/SVG/WebGL 再渲染；<a href="https://github.com/dyfcalid/code-any-shape" target="_blank" rel="noopener">dyfcalid/code-any-shape</a> — 179★ 一张图进、可编辑的 3D 程序出，4B 视觉-语言模型写 GeoFunc 程序；<a href="https://github.com/bulkgrid/bulkparse" target="_blank" rel="noopener">bulkgrid/bulkparse</a> — 48★ Rust 快速文档解析，PDF/Office/表格转 Markdown；<a href="https://github.com/zfkarl/MedJev" target="_blank" rel="noopener">zfkarl/MedJev</a> — 319★ 医疗影像快速理解的视觉-语言决策模型，与你报考的生物医学工程方向相关。 - <b>社区热议</b>：HN 本周“本地模型已经够用了”帖 646 points、510 评论，讨论收敛到混合架构——云端模型做规划与审查、本地模型干批量活，理由不只是成本，还有隐私与怕厂商收紧访问；Show HN 有人把 AI Agent 连开 15 天写出一个视频编解码器。r/LocalLLaMA 继续围攻 TRACE Act（要求下载特定开源模型时登记身份信息，713 upvotes、305 评论），社区担心普通下载被当作监控对象。 - 来源：https://github.com/wrong-nebula/sculta - 来源：https://www.mosir.ai/wire/2026-12-13/hacker-news-splits-over-a-post-saying-local-models-are-good-enough-now - 来源：https://www.apexintelligence.co.uk/apex-iq/2026-12-13</p></div></section>
 <footer>由 Muse 每日自动生成 · 仅供学习交流<br>
 <a class="arch" href="archive.html">往期日报归档 →</a></footer>
 </main>
