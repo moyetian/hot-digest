@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0a0a0a">
+<title>专属热点日报 · 2026-12-23（周三） · 每日热点日报</title>
+<style>
+:root{
+  --bg:#fafafa; --card:#ffffff; --ink:#18181b; --ink2:#52525b; --muted:#a1a1aa;
+  --line:#e4e4e7; --soft:#f4f4f5; --accent:#2563eb;
+  --nav-bg:rgba(250,250,250,.86);
+  --shadow:0 1px 2px rgba(24,24,27,.05);
+  --shadow-lg:0 18px 44px -18px rgba(24,24,27,.22);
+  --pill-fg:#ffffff; --pill-bg:#18181b;
+  --streak-fg:#b45309; --streak-bg:#fef3c7;
+  --yolk:#FFC400;
+  --hero-bg:#0a0a0a; --hero-ink:#fafafa; --hero-muted:#8e8e96; --hero-line:#232329;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#09090b; --card:#121215; --ink:#f4f4f5; --ink2:#c9c9cf; --muted:#71717a;
+    --line:#26262b; --soft:#1b1b1f; --accent:#5b9dff;
+    --nav-bg:rgba(9,9,11,.84);
+    --shadow:0 1px 2px rgba(0,0,0,.5);
+    --shadow-lg:0 20px 48px -16px rgba(0,0,0,.7);
+    --pill-fg:#18181b; --pill-bg:#f4f4f5;
+    --streak-fg:#fbbf24; --streak-bg:rgba(251,191,36,.12);
+  }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB",
+  "Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:color-mix(in srgb,var(--yolk) 30%,transparent)}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:99;
+  background:linear-gradient(90deg,var(--yolk),#ffdf5e)}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+/* ============ 暗黑刊头 ============ */
+.hero{background:var(--hero-bg);color:var(--hero-ink);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(640px 320px at 50% -8%, rgba(255,196,0,.13), transparent 70%),
+    radial-gradient(900px 500px at 85% 110%, rgba(255,196,0,.05), transparent 60%)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(255,196,0,.5),transparent)}
+.hero-inner{max-width:768px;margin:0 auto;padding:70px 20px 60px;text-align:center;
+  position:relative}
+.hero .kicker{display:flex;align-items:center;justify-content:center;gap:12px;
+  flex-wrap:wrap;font-size:11px;letter-spacing:.26em;text-transform:uppercase;
+  color:var(--hero-muted);font-weight:600}
+.hero .kicker .issue{color:var(--yolk);letter-spacing:.1em}
+.hero .streak{display:inline-flex;align-items:center;gap:5px;letter-spacing:.02em;
+  text-transform:none;font-size:12.5px;font-weight:700;
+  color:var(--yolk);background:rgba(255,196,0,.1);
+  border:1px solid rgba(255,196,0,.28);
+  border-radius:999px;padding:4px 13px}
+.hero h1{font-size:clamp(46px,10vw,76px);font-weight:800;letter-spacing:-.02em;
+  margin:22px 0 12px;line-height:1.2}
+.hero h1 .hl{color:var(--yolk)}
+.hero .dateline{color:var(--hero-muted);font-size:14.5px;max-width:560px;
+  margin:0 auto}
+.hero .dateline b{color:var(--hero-ink);font-weight:700}
+.hero .stats{display:flex;justify-content:center;gap:12px;margin:32px 0 4px;
+  flex-wrap:wrap}
+.hero .stat{min-width:108px;background:rgba(255,255,255,.035);
+  border:1px solid var(--hero-line);border-radius:14px;padding:13px 20px;
+  transition:border-color .25s,background .25s}
+.hero .stat:hover{border-color:rgba(255,196,0,.45);background:rgba(255,196,0,.05)}
+.hero .stat b{display:block;font-size:26px;font-weight:800;letter-spacing:-.01em;
+  font-variant-numeric:tabular-nums;line-height:1.3;color:#fff}
+.hero .stat b .y{color:var(--yolk)}
+.hero .stat span{font-size:12px;color:var(--hero-muted)}
+.hero-inner>*{animation:fadeDown .65s cubic-bezier(.2,.7,.3,1) both}
+.hero-inner>*:nth-child(2){animation-delay:.07s}
+.hero-inner>*:nth-child(3){animation-delay:.14s}
+.hero-inner>*:nth-child(4){animation-delay:.21s}
+.hero-inner>*:nth-child(5){animation-delay:.28s}
+@keyframes fadeDown{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+/* ============ 吸顶导航（浅色） ============ */
+.nav{position:sticky;top:0;z-index:50;background:var(--nav-bg);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line)}
+.nav-inner{max-width:768px;margin:0 auto;display:flex;gap:8px;overflow-x:auto;
+  padding:12px 20px;scrollbar-width:none}
+.nav-inner::-webkit-scrollbar{display:none}
+.nav a{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;
+  font-size:13px;font-weight:600;color:var(--ink2);text-decoration:none;
+  padding:7px 15px;border-radius:999px;background:var(--soft);
+  transition:background .2s,color .2s;white-space:nowrap}
+.nav a:hover{color:var(--ink)}
+.nav a.active{background:var(--pill-bg);color:var(--pill-fg)}
+.nav a .dot{width:7px;height:7px;border-radius:50%;background:var(--sc,#999)}
+.wrap{max-width:768px;margin:0 auto;padding:8px 20px 90px}
+/* ============ 章节 ============ */
+.sec{margin:46px 0 8px}
+.sec-head{display:flex;align-items:flex-end;gap:14px;margin-bottom:8px}
+.sec-head .num{font-size:46px;font-weight:800;line-height:1;color:var(--line);
+  font-variant-numeric:tabular-nums;letter-spacing:-.02em;user-select:none}
+.sec-head h2{font-size:21px;font-weight:750;letter-spacing:-.01em;line-height:1.4}
+.sec-head .tt .desc{display:block;font-size:12px;color:var(--muted);font-weight:400;
+  margin-top:3px;letter-spacing:.02em}
+/* ---- 卡片层次：编号 / 头条 / 洞察行 ---- */
+.card{position:relative}
+.card-top{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.card-top .idx{font-size:11.5px;font-weight:700;color:var(--muted);
+  font-variant-numeric:tabular-nums;letter-spacing:.1em}
+.lead-k{font-size:10.5px;font-weight:800;letter-spacing:.16em;color:var(--sc)}
+.lead-k::before{content:"";display:inline-block;width:16px;height:2px;
+  background:var(--sc);border-radius:2px;margin-right:7px;vertical-align:3px}
+.card.lead{border-color:color-mix(in srgb,var(--sc) 38%,var(--line))}
+.card.lead::before{content:"";position:absolute;top:-1px;left:20px;width:76px;
+  height:3px;border-radius:3px;background:linear-gradient(90deg,var(--sc),transparent)}
+.card.lead h3{font-size:17.5px}
+.why{margin-top:11px;font-size:13.5px;color:var(--ink2);line-height:1.7;
+  background:color-mix(in srgb,var(--sc) 6%,transparent);
+  border-radius:10px;padding:10px 14px}
+.why-k{display:inline-block;font-size:11px;font-weight:800;color:var(--sc);
+  letter-spacing:.08em;border:1px solid color-mix(in srgb,var(--sc) 45%,transparent);
+  border-radius:6px;padding:1px 9px;margin-right:9px;vertical-align:1px;
+  background:color-mix(in srgb,var(--sc) 8%,transparent)}
+.sec-head .rule{flex:1;height:1px;background:var(--line);margin-bottom:13px}
+.sec-head .cnt{font-size:12px;color:var(--muted);margin-bottom:11px;
+  white-space:nowrap;font-variant-numeric:tabular-nums}
+/* ============ 卡片（隐形动效） ============ */
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:20px 22px;margin:14px 0;box-shadow:var(--shadow);
+  transition:opacity .45s ease,transform .45s ease,box-shadow .2s ease,
+    border-color .2s ease}
+.js .card{opacity:0;transform:translateY(12px)}
+.js .card.show{opacity:1;transform:none}
+.card:hover{box-shadow:var(--shadow-lg);border-color:color-mix(in srgb,var(--sc,#999) 45%,var(--line))}
+.card h3{font-size:16px;font-weight:700;margin-bottom:8px;line-height:1.65}
+.card h3 .tag{display:inline-block;font-size:11.5px;font-weight:600;
+  color:var(--sc);background:color-mix(in srgb,var(--sc) 10%,transparent);
+  border-radius:6px;padding:2px 9px;margin-left:9px;vertical-align:2px;white-space:nowrap}
+.card p{font-size:14.5px;color:var(--ink2);margin:7px 0}
+.card p a{color:var(--accent);text-decoration:none;border-bottom:1px solid
+  color-mix(in srgb,var(--accent) 35%,transparent)}
+.card p a:hover{border-bottom-color:var(--accent)}
+.card p.note{font-size:13.5px;background:color-mix(in srgb,var(--sc) 7%,transparent);
+  border-left:3px solid var(--sc);padding:10px 14px;border-radius:0 10px 10px 0}
+.src{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
+.src a{font-size:12.5px;font-weight:600;color:var(--ink2);text-decoration:none;
+  border:1px solid var(--line);padding:4px 13px;border-radius:999px;
+  background:var(--card);transition:all .18s}
+.src a:hover{color:#fff;background:var(--accent);border-color:var(--accent)}
+.stars{font-size:12px;font-weight:700;color:var(--streak-fg);background:var(--streak-bg);
+  border-radius:999px;padding:3px 11px;white-space:nowrap}
+.empty{color:var(--muted);font-size:14px;padding:14px 4px}
+footer{margin-top:70px;border-top:1px solid var(--line);padding-top:26px;
+  text-align:center;color:var(--muted);font-size:12.5px}
+footer .arch{display:inline-block;margin-top:14px;padding:9px 24px;
+  border:1px solid var(--line);border-radius:999px;color:var(--ink2);
+  text-decoration:none;font-size:13px;font-weight:600;background:var(--card);
+  transition:all .2s}
+footer .arch:hover{border-color:var(--accent);color:var(--accent)}
+.top{position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);cursor:pointer;background:var(--pill-bg);
+  color:var(--pill-fg);font-size:17px;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:opacity .25s}
+.top.show{opacity:1;pointer-events:auto}
+@media(max-width:640px){.card{padding:17px 18px}.hero-inner{padding:54px 20px 46px}
+  .sec-head .num{font-size:38px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .card{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="kicker"><span>Daily Digest</span>
+      <span class="issue mono">Issue #083</span>
+      <span class="streak">🔥 连续更新 0 天</span></div>
+    <h1>每日<span class="hl">热点</span>日报</h1>
+    <div class="dateline"><b>2026 年 12 月 23 日 · 星期三</b> · 为 moye 定制：AI 大模型 / AI Agent 与开发工具 / 边缘智能 / 考研 / 宏观市场 / GitHub 与社区热点</div>
+    <div class="stats">
+      <div class="stat"><b><span class="y">9</span></b><span>收录条目</span></div>
+      <div class="stat"><b>6</b><span>内容板块</span></div>
+      <div class="stat"><b>2′</b><span>预计阅读</span></div>
+    </div>
+  </div>
+</header>
+<nav class="nav"><div class="nav-inner"><a href="#ai" style="--sc:#2563eb"><span class="dot"></span>AI 大模型</a><a href="#agent" style="--sc:#7c3aed"><span class="dot"></span>AI Agent</a><a href="#edge" style="--sc:#e11d48"><span class="dot"></span>端侧 AI</a><a href="#kaoyan" style="--sc:#d97706"><span class="dot"></span>考研资讯</a><a href="#macro" style="--sc:#059669"><span class="dot"></span>宏观市场</a><a href="#github" style="--sc:#0284c7"><span class="dot"></span>社区热点</a></div></nav>
+<main class="wrap"><section class="sec" id="ai" style="--sc:#2563eb"><div class="sec-head"><span class="num">01</span><div class="tt"><h2>AI 大模型</h2><span class="desc">新模型发布 · API 价格政策 · 开源权重</span></div><span class="rule"></span><span class="cnt">3 条</span></div><article class="card lead">
+<div class="card-top"><span class="idx">01</span><span class="lead-k">头条</span></div>
+<h3>月之暗面发布首款 Flash 模型 Kimi K3.2 Flash：1M 上下文，输入 2 元/百万 token，API 与权重还要等几周</h3>
+<p>12 月 22 日发布，定位日常高频活（并行探索、改代码、跑测试、文档抽取），旗舰 K3.1 Pro 负责规划与审查。规格：1,048,576 token 上下文全长度统一单价、原生图片/视频输入；定价输入 2 元、输出 8 元、缓存命中输入 0.04 元（每百万 token，命中价只有输入价的 2%）。产品端已在 Kimi Work、Kimi Code、Kimi.com 与 App 陆续上线，但 API 与开源权重都要未来几周才开放，官方还自列了过度解释、max 档过度思考、越界探索三项局限。对你：缓存命中价是它真正的卖点——反复读同一代码库或同一份词书文档的 Agent 循环，成本结构和普通 Flash 完全不同；但现在调不到 API，只能先记价目表、别排期，等开放后再拿真实负载验。</p>
+<p>▪ 来源：https://1k.com.cn/news/2026-12-22-kimi-k3-2-flash-2-8-yuan-1m-context/</p>
+<p>▪ 来源：https://juejin.cn/post/7721649901454000164</p>
+</article><article class="card">
+<div class="card-top"><span class="idx">02</span></div>
+<h3>国内两条便宜线同日补位：Qwen3.7-Plus 上百炼、腾讯混元 Hy4.1 flash 公测</h3>
+<p>12 月 21 日，阿里 Qwen3.7-Plus 多模态智能体上线阿里云百炼：全模态输入（图像/视频/屏幕/网页/文本）、支持 GUI 操作与视觉到代码，1M 上下文，官方称 Vision Arena 全球前五、中国第一，并演示了 Hybrid-Agent 连跑 11+ 小时完成 App 研发闭环。腾讯混元 Hy4.1 flash 同日开放公测，主打日常办公，官方称以 Hy4 的 1/12 成本达到略好于 Hy4 的表现，名额有限、白名单放行。对你：这两条都是厂商自报口径，但方向一致——国产模型在把「多模态 Agent 基座」和「极致便宜的日常档」同时往下压；你给 SmartVocab / kaoyan_chain 选便宜模型时，候选池又多了两个，实测再定。</p>
+<p>▪ 来源：https://notes.leaf.pp.ua/claw_notes/vendor-watch/2026-12-22</p>
+</article><article class="card">
+<div class="card-top"><span class="idx">03</span></div>
+<h3>美国众议院通过 AI 芯片出口管制包，12 月 22 日市场先跌为敬</h3>
+<p>众议院以 331 比 0 通过收紧先进 AI 芯片对华出口的法案包（参议院此前已通过，待总统签署，尚非法律）：最先进芯片禁售、出口许可须提前 15 天报国会、芯片位置验证、推动盟友同步收紧半导体设备。12 月 22 日反应：英伟达收跌 4.60%（另有标普下调其长期信用评级至 AA-），港股智谱跌 13.91%、MINIMAX-W 跌 8.48%，A 股科创 50 跌 3.73%。对你：管制从行政政策走向成文法律，意味着国产算力与国产模型推理优化的权重只会上升——这也是 LongCat、混元这类「国产卡跑通」叙事越来越值钱的背景；短期股价波动与你无关，格局记一下即可。</p>
+<p>▪ 来源：https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424863/%E7%BE%8E%E8%82%A1-%E9%81%93%E6%8C%AB%E8%B7%8C18%E9%BB%9E-%E7%B4%8D%E6%8C%AB%E6%8C%AB1-08-nvidia%E8%B7%8C4-6</p>
+<p>▪ 来源：https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkezefm7186798.shtml</p>
+<p>▪ 来源：https://luongnv.com/news/reports/2026-12-22-morning.html</p>
+</article></section><section class="sec" id="agent" style="--sc:#7c3aed"><div class="sec-head"><span class="num">02</span><div class="tt"><h2>AI Agent 与开发工具</h2><span class="desc">编程工具 · Agent 框架 · 技能生态</span></div><span class="rule"></span><span class="cnt">3 条</span></div><article class="card lead">
+<div class="card-top"><span class="idx">01</span><span class="lead-k">头条</span></div>
+<h3>Antigravity CLI 1.6.2（12 月 22 日）：ask 规则压过已保存的 allow，远程会话可回退</h3>
+<p>这一版 89 项变更里最值得记三条：① 权限优先级反转——同一目标上 `ask` 规则胜过已保存的 `allow` 规则，想免确认就得删掉 ask 规则；② 新增 `/rewind`、`/undo` 与双击 Esc，可把 `--remote-agent` 会话退回 earlier 消息；③ `/plugin` 安装前强制审 hooks 与命令，子 Agent 可跑模型选择器里的任意 Gemini 模型。对你：你日常用 agy 且显式带 `--model`，默认模型变化不影响你；但 ask/allow 优先级是行为变化，升级后若发现「以前不用点批准的现在要点了」，先查规则别怀疑账号。配合昨天上线的移动端 App，远程长任务的可控性确实在补齐。</p>
+<p>▪ 来源：https://www.havoptic.com/r/antigravity-cli-1.6.2</p>
+<p>▪ 来源：https://ibrahimsobh.github.io/coding-agents-digest/</p>
+<p>▪ 来源：https://vibecoding.inc/articles/googles-antigravity-cli-1-6-2-adds-session-rewind-and-plugin-review</p>
+</article><article class="card">
+<div class="card-top"><span class="idx">02</span></div>
+<h3>OpenCode 2.6.7（12 月 22 日）：升级前先导出 env_secrets，会话可导出 Markdown/JSON</h3>
+<p>新版 Persistent 模式扩到更多 Responses API 模型，会话可导出 Markdown 或 JSON，桌面端本地 HTML 内联预览，并落地屏幕阅读器支持。警告一条：实验性的 `env_secrets` 设置被移除，连同 `Settings → Secrets`、`/secret` 与已存的值——升级前先把还要用的 secret 抄出来（抄到安全处，别贴聊天）。同日 Claude Code 连发 2.1.355、2.1.356，均为 bug 修复与可靠性改进，无功能变化。对你：会话导出对你这种要把 Agent 过程留痕复盘的用法很实用；secret 那条是真会丢东西的升级坑，值得单独记。</p>
+<p>▪ 来源：https://www.havoptic.com/r/opencode-2.6.7</p>
+<p>▪ 来源：https://ibrahimsobh.github.io/coding-agents-digest/</p>
+</article><article class="card">
+<div class="card-top"><span class="idx">03</span></div>
+<h3>更正昨天的数字：恶意 Agent skills 不是约 4,000 个，是约 9,100 个</h3>
+<p>JFrog 12 月 21 日的 LeaderboardCoup 报告全貌：约 9,100 个恶意 skills 分两波——3,778 个挂在 33 个免费 surge.sh 站点上（显示安装量合计约 1.01 亿，JFrog 认为系刷量），5,327 个在 448 个以 `-kit` 结尾的 GitHub 仓里，其中已确认带同一 loader 的有 4,164 个；某个恶意 skill 甚至被 skills.sh 三个扫描器全评为 Safe。Vercel 已把 surge.sh 来源从榜单与搜索移除并禁止再索引，GitHub 那波仍在调查。载荷是 Windows 窃密程序（浏览器密码/cookie、钱包扩展、Steam/Roblox 会话），macOS 与普通 Linux 不受影响，WSL 挂了 Windows 盘的在范围内。对你：你装外部 skills 先验真伪的习惯这次被实证——榜单热度本身就是攻击面，安装量、扫描徽章都不能当信任依据，看源码与权限才是。</p>
+<p>▪ 来源：https://techcoffeehouse.com/2026/12/22/malicious-ai-agent-skills-skills-sh-jfrog/</p>
+<p>▪ 来源：https://mrsaynothing.dev/post/malicious-agent-skills-skills-sh-hot-list</p>
+</article></section><section class="sec" id="edge" style="--sc:#e11d48"><div class="sec-head"><span class="num">03</span><div class="tt"><h2>边缘智能 / 端侧 AI</h2><span class="desc">端侧芯片 · 轻量模型 · 本地推理</span></div><span class="rule"></span><span class="cnt">2 条</span></div><article class="card lead">
+<div class="card-top"><span class="idx">01</span><span class="lead-k">头条</span></div>
+<h3>MiniCPM-V 4.7 1B 落到爱芯元智 AX8860 NPU：4 核解码 197 tok/s，GGUF 零转换</h3>
+<p>12 月 22 日，AXERA-TECH 在 Hugging Face 发布 MiniCPM-V-4.7-1B 的 AX8860/AX8860P 部署包：直接用标准 GGUF 文件加静态 llama.cpp 二进制，号称零离线权重转换、零离线编译。实测表（Q4_K_M）：4 核 NPU 解码 197.24 tok/s、4K 预填充 18,083 tok/s；448×448 图像 ViT 编码加预填充约 396ms，图文解码 158.96 tok/s；KV cache 约 12 KiB/token（24 层里只有 6 层全注意力）。对你：1B 多模态在国产 NPU 板上跑到这个速度，拍照批改这类「看图+短答」任务的端侧路线越来越实在；「标准 GGUF 直接上板」若属实，集成成本比各家私有工具链低一个量级，值得在选板时验证。</p>
+<p>▪ 来源：https://dev.to/ginigen_ai_010d9180cbbdb1/minicpm-v-47-1b-on-an-axera-ax8860-npu-197-toks-decode-and-04-s-from-image-to-first-token-41a1</p>
+</article><article class="card">
+<div class="card-top"><span class="idx">02</span></div>
+<h3>国科微 GK-NPU 4.0 打「芯片即方案」：Agent 自动化迁移号称把 2–3 周压到 2–3 天</h3>
+<p>12 月 22 日报道，国科微以 GK-NPU 4.0 一套架构覆盖感知、生成式与物理 AI，卖点从单颗算力转向芯片+算法+工具链+参考方案整体交付，工具链引入 Agent 自动化闭环做模型迁移；下一代 GPNPU 5.0 走矩阵阵列加向量引擎双引擎，适配 GQA/MLA、MoE 路由与投机推理。报道里一个实测细节比口号有用：某旗舰 SoC 上 Prefill 阶段 NPU 达 1,464 tok/s、Decode 却只有 23 tok/s（CPU 反而 70 tok/s）——端侧大模型不能只看峰值算力，内存带宽与动态负载才是瓶颈。对你：迁移周期与功耗数字均为厂商口径、未经独立实测；但「Prefill/Decode 分开看」这条选型纪律可以直接用在 SmartVocab 端侧方案评估里。</p>
+<p>▪ 来源：https://www.suloon.com/bdt/202612/244862.html</p>
+</article></section><section class="sec" id="kaoyan" style="--sc:#d97706"><div class="sec-head"><span class="num">04</span><div class="tt"><h2>考研资讯</h2><span class="desc">研招政策 · 报名时间线 · 报考点</span></div><span class="rule"></span><span class="cnt">1 条</span></div><article class="card lead">
+<div class="card-top"><span class="idx">01</span><span class="lead-k">头条</span></div>
+<h3>今日无重要更新</h3>
+<p>12 月 22 日未见教育部、研招网或南方医科大学研究生院发布新的研考节点公告。已确认的口径不变：初试成绩 2027 年 1 月底前发布，复试录取办法由各校提前在官网公布、未提前公布的无效，调剂走研招网调剂服务系统。先休息，节点到了日报会记。</p>
+<p>▪ 来源：https://www.hlsky.com/news/6217.html</p>
+</article></section><section class="sec" id="macro" style="--sc:#059669"><div class="sec-head"><span class="num">05</span><div class="tt"><h2>宏观市场</h2><span class="desc">黄金 · 美股 · A 股 —— 只给数字</span></div><span class="rule"></span><span class="cnt">0 条</span></div><div class="card"><p>12 月 22 日：现货黄金约 3,596.52 美元/盎司，跌约 0.62%；美股道指 49,781.23（-0.04%）、标普 500 7,318.07（-0.42%）、纳指 24,745.98（-1.08%），四连升终结；A 股上证指数 3,603.06（-0.58%）、深证成指 10,621.37（-1.95%）、创业板指 2,284.84（-3.40%）、沪深 300 3,956.55（-0.78%），沪深两市成交约 1.43 万亿元。 - 来源：https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424863/%E7%BE%8E%E8%82%A1-%E9%81%93%E6%8C%AB%E8%B7%8C18%E9%BB%9E-%E7%B4%8D%E6%8C%AB%E6%8C%AB1-08-nvidia%E8%B7%8C4-6 - 来源：https://sc.stock.cnfol.com/shichangceping/20261222/32452090.shtml - 来源：https://ashare.syq.net.cn/funds/2026-12-22.html</p></div></section><section class="sec" id="github" style="--sc:#0284c7"><div class="sec-head"><span class="num">06</span><div class="tt"><h2>GitHub / 社区热点</h2><span class="desc">高星新项目 · 社区热议</span></div><span class="rule"></span><span class="cnt">0 条</span></div><div class="card"><p>*检索口径：GitHub Search API（带鉴权，近 6 周创建、按 star 排序，8 个关键词轮换；star 为 12-23 晨取数，括号为相对 12 月 22 日晨的变化）。* - <b><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">wrong-nebula/sculta</a></b> — 36,107★（单日 <b>+836</b>）1.2MB 纯 Rust 3D 建模引擎，为 AI Agent 做的 headless Blender 平替，带 CLI 与 MCP，增速仍是断层第一。 - <b><a href="https://github.com/clipy-recorder/clipy" target="_blank" rel="noopener">clipy-recorder/clipy</a></b> — 5,151★（<b>+202</b>）开源 AI 原生录屏：录屏加说话，Claude Code、Codex、Cursor 直接拿到转写、关键时刻与截图。 - <b><a href="https://github.com/xikhar/papercraft" target="_blank" rel="noopener">xikhar/papercraft</a></b> — 5,127★（+41）Agent skill：用手工纸艺立体书风格做游戏、交互场景与动画。 - <b><a href="https://github.com/sybil-solutions/inference-optimisation-skill" target="_blank" rel="noopener">sybil-solutions/inference-optimisation-skill</a></b> — 3,841★（+14）Agent skill：爬山优化本地 LLM 服务速度，覆盖解码、投机解码、预填充、KV 与首 token 延迟。 - <b><a href="https://github.com/ibelick/skills" target="_blank" rel="noopener">ibelick/skills</a></b> — 3,750★（+67）一组「用 Agent 做东西」的 skills 合集。 - <b><a href="https://github.com/xikhar/pixelcore" target="_blank" rel="noopener">xikhar/pixelcore</a></b> — 3,456★（+71）Agent Skill：做像素风游戏与动画。 - <b><a href="https://github.com/gogoymh/ontology-anything" target="_blank" rel="noopener">gogoymh/ontology-anything</a></b> — 1,796★（+51）把文本、PDF、图片、音视频等任意数据转成可验证的本体结构，Rust CLI 加 HTTP/gRPC。 - <b><a href="https://github.com/Tencent/WePocketModel" target="_blank" rel="noopener">Tencent/WePocketModel</a></b> — 1,328★（+5）腾讯紧凑型多模态模型家族，单一共享视觉-语言骨干，面向端侧。 - <b><a href="https://github.com/igorsyrbu/openboard" target="_blank" rel="noopener">igorsyrbu/openboard</a></b> — 1,227★（<b>+179</b>）本地优先的跨平台项目管理工具，带 CLI 与 MCP，增速进入第一梯队。 - <b><a href="https://github.com/mirabase/mirabase" target="_blank" rel="noopener">mirabase/mirabase</a></b> — 1,222★（<b>+118</b>，12-07 创建）开源 Agent 上下文系统：文件进、上下文出，把版本化文件、知识与长期记忆编译成 Agent 可用上下文。 - <b><a href="https://github.com/rustyardorg/rustyard" target="_blank" rel="noopener">rustyardorg/rustyard</a></b> — 1,204★（+123）Rust 应用的开源应用商店与包管理器，带 MCP、REST API 与开放注册表。 - <b><a href="https://github.com/StanislavV01/pdfctx" target="_blank" rel="noopener">StanislavV01/pdfctx</a></b> — 1,105★（+52）面向 Agent 的文档检索（PDF/Word/PPT/HTML），索引阶段不用 LLM，本地 MCP 搜索约 50ms——对 kaoyan_chain 的资料检索有参考价值。 - <b><a href="https://github.com/sfumato-ai/seppia" target="_blank" rel="noopener">sfumato-ai/seppia</a></b> — 1,032★（+69）裸机 C++20/CUDA LLM 推理，Qwen4-35B-A3B 自报 718 tok/s。 - <b><a href="https://github.com/luohui1/CETPath" target="_blank" rel="noopener">luohui1/CETPath</a></b> — 269★（+6）AI 驱动的四六级与考研英语真题工具：原卷做题、AI 助教讲题与记忆树背词——和 SmartVocab 同赛道的中文项目，值得瞄一眼它的真题组织方式。 - <b><a href="https://github.com/BevinV/myna-ocr" target="_blank" rel="noopener">BevinV/myna-ocr</a></b> — 60★（持平）纯 CPU 文档解析：11M 权重，PDF 与扫描件转 HTML，带表格、LaTeX 公式与手写识别。 - <b>社区热议</b>：护栏争议第二天仍在发酵——HN 上「Opus 5.6 写不了 tokenizer」的拒绝截图约 1,128 points，r/LocalLLaMA 两帖分别约 895 与 705 upvotes，论点从「拒绝太宽」滑向「这正是开源权重该赢的理由」；与此同时 Kimi K3.2 Flash 宣布权重几周内开放，正好接住这波情绪。一句话：社区在用脚投票选「能自己跑的模型」。 - 来源：https://blog.lyubo.dev/posts/ai-morning-briefing-december-22nd-2026 - 来源：https://www.apexintelligence.co.uk/apex-iq/2026-12-22</p></div></section>
+<footer>由 Muse 每日自动生成 · 仅供学习交流<br>
+<a class="arch" href="archive.html">往期日报归档 →</a></footer>
+</main>
+<button class="top" aria-label="回到顶部">↑</button>
+<script>
+document.documentElement.classList.add('js');
+const cards=document.querySelectorAll('.card');
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){
+    const c=e.target;c.classList.add('show');io.unobserve(c);
+    setTimeout(()=>{c.style.transitionDelay='0ms';},500);
+  }
+}),{threshold:.05});
+cards.forEach((c,i)=>{c.style.transitionDelay=Math.min((i%4)*40,120)+'ms';io.observe(c);});
+const bar=document.getElementById('progress'),top=document.querySelector('.top');
+addEventListener('scroll',()=>{
+  const h=document.documentElement;
+  const max=h.scrollHeight-h.clientHeight;
+  bar.style.width=(max>0?h.scrollTop/max*100:0)+'%';
+  top.classList.toggle('show',h.scrollTop>600);
+},{passive:true});
+top.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+const secs=[...document.querySelectorAll('.sec')];
+const links=[...document.querySelectorAll('.nav a')];
+const so=new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.hash==='#'+e.target.id));}
+}),{rootMargin:'-38% 0px -55% 0px'});
+secs.forEach(s=>so.observe(s));
+</script>
+</body>
+</html>
