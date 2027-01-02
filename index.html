@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#0a0a0a">
-<title>专属热点日报 · 2027-01-01（周五） · 每日热点日报</title>
+<title>专属热点日报 · 2027-01-02（周六） · 每日热点日报</title>
 <style>
 :root{
   --bg:#fafafa; --card:#ffffff; --ink:#18181b; --ink2:#52525b; --muted:#a1a1aa;
@@ -176,12 +176,12 @@ footer .arch:hover{border-color:var(--accent);color:var(--accent)}
 <header class="hero">
   <div class="hero-inner">
     <div class="kicker"><span>Daily Digest</span>
-      <span class="issue mono">Issue #092</span>
+      <span class="issue mono">Issue #093</span>
       <span class="streak">🔥 连续更新 0 天</span></div>
     <h1>每日<span class="hl">热点</span>日报</h1>
-    <div class="dateline"><b>2027 年 1 月 1 日 · 星期五</b> · 为 moye 定制：AI 大模型 / AI Agent 与开发工具 / 边缘智能 / 考研 / 宏观市场 / GitHub 与社区热点</div>
+    <div class="dateline"><b>2027 年 1 月 2 日 · 星期六</b> · 为 moye 定制：AI 大模型 / AI Agent 与开发工具 / 边缘智能 / 考研 / 宏观市场 / GitHub 与社区热点</div>
     <div class="stats">
-      <div class="stat"><b><span class="y">13</span></b><span>收录条目</span></div>
+      <div class="stat"><b><span class="y">12</span></b><span>收录条目</span></div>
       <div class="stat"><b>6</b><span>内容板块</span></div>
       <div class="stat"><b>3′</b><span>预计阅读</span></div>
     </div>
@@ -190,76 +190,73 @@ footer .arch:hover{border-color:var(--accent);color:var(--accent)}
 <nav class="nav"><div class="nav-inner"><a href="#ai" style="--sc:#2563eb"><span class="dot"></span>AI 大模型</a><a href="#agent" style="--sc:#7c3aed"><span class="dot"></span>AI Agent</a><a href="#edge" style="--sc:#e11d48"><span class="dot"></span>端侧 AI</a><a href="#kaoyan" style="--sc:#d97706"><span class="dot"></span>考研资讯</a><a href="#macro" style="--sc:#059669"><span class="dot"></span>宏观市场</a><a href="#github" style="--sc:#0284c7"><span class="dot"></span>社区热点</a></div></nav>
 <main class="wrap"><section class="sec" id="ai" style="--sc:#2563eb"><div class="sec-head"><span class="num">01</span><div class="tt"><h2>AI 大模型</h2><span class="desc">新模型发布 · API 价格政策 · 开源权重</span></div><span class="rule"></span><span class="cnt">4 条</span></div><article class="card lead">
 <div class="card-top"><span class="idx">01</span><span class="lead-k">头条</span></div>
-<h3>中国电信 Xing4.1-Flash 开源权重（12 月 30 日上架、12 月 31 日发酵）：285B-A17B，Apache 2.0</h3>
-<p>星辰 AGI 实验室在 Hugging Face 放出 Xing4.1-Flash：总参 285B、激活 17B，MLA+DSA+IndexShare，原生 1M 上下文，官方称在 8,192 张昇腾 910C + MindSpore 上训练，BF16 权重约 572GB、需约 8×80GB 显存，分数为官方自报。对你：这正是你词书批量在用的 TeleAI 星辰一系，权重开源意味着同一模型有了自托管与许可证层面的退路，但体量决定了它与你的 4 核 4G 服务器、笔记本都无关，价值在供应链信号不在部署。</p>
-<p>▪ 来源：https://tsnmedia.org/xing4-1-flash-open-weights/</p>
-<p>▪ 来源：https://onthewire.ai/article/china-telecom-releases-xing4-1-flash-an-open-weights-model-it-says-was-trained-o</p>
+<h3>Grok 5 开放 beta（12 月 31 日宣布）：1.8T 循环 Transformer，AA 指数 60</h3>
+<p>SpaceX Super Intelligence（原 xAI）称 Grok 5 在 22 万张 GPU 上 11 天训完 100 万亿 token，上下文约 500K—576K（正式版后开放 1M），API 标价输入 2 美元/百万 token、输出 6 美元、缓存 0.20 美元，beta 期半价；Artificial Analysis 综合指数 60，低于 Claude Opus 5.6 的 65 与 GPT-6.3 Astra 的 61，工程类基准为官方自报。对你：看点不在名次，在「缓存价 + beta 半价」的成本结构——你多模型 CLI 的成本表正该把缓存命中价单列。</p>
+<p>▪ 来源：https://npdev.ai/news/ai/2027-01-01</p>
+<p>▪ 来源：https://siahglobal.com/zh/brief/2027-01-01/</p>
 </article><article class="card">
 <div class="card-top"><span class="idx">02</span></div>
-<h3>Kimi K3.2 Flash 疑似 335B MoE 被托管页泄露（12 月 31 日）：权重仍未公开</h3>
-<p>Fireworks 上线托管时页面一度写明 335B MoE、随后删除，月之暗面未确认参数量；托管价输入 0.30 美元/百万 token、输出 1.20 美元、缓存输入 0.006 美元，1M 上下文，Fireworks 自测称法律合同测试 29 个模型中第一、单题成本约 Gemini 4 Carbon 的四分之一，长任务则有 30/128 题超时归零。对你：缓存价低到 0.006 美元是 Agent 循环场景的真变量，你多模型 CLI 做成本表时值得单列「缓存命中价」一栏；335B 在权重公开前只当未证实数字。</p>
-<p>▪ 来源：https://en.theblockbeats.news/flash/385586</p>
-<p>▪ 来源：https://news.promptgoblins.ai/event/fireworks-moonshot-s-kimi-k3-2-flash-launches-on-serverless-with-1m-context-and-low-cost</p>
+<h3>River-1-Base 开放权重（12 月 31 日）：2.66T 总参、52.8B 激活，4 人约 60 天</h3>
+<p>前 xAI 联合创始人 Igor Babuschkin 的 River AI 放出 2.66T 参数 MoE 基座模型，每 token 激活 52.8B，原生 1M 上下文，权重约 5.32TB 在 Hugging Face，许可证要求衍生模型名保留「River」；目前只是基座、后训练未完成。对你：体量与你的服务器、笔记本都无关，价值在信号——前沿级预训练的成本叙事被一家 4 人团队改写，社区对「开放但跑不起」的质疑同样值得看。</p>
+<p>▪ 来源：https://kaixinguor.com/daily-ai/web/2027-01-01-en.html</p>
+<p>▪ 来源：https://blog.lyubo.dev/posts/ai-morning-briefing-january-1st-2027</p>
 </article><article class="card">
 <div class="card-top"><span class="idx">03</span></div>
-<h3>小米 Xiaomi-Robotics-2 与字节 SeedWorld（12 月 30 日发布）：具身与世界模型年末扎堆</h3>
-<p>小米称 XR-2 在汽车工厂两台机器人连续 20 小时自主折叠 3,294 个料箱，48 个未训练开放任务平均进度 78.1%、全任务成功率 54.2%，权重与 API 仍是计划、仓库目前只有 README 与 Apache 2.0 许可证；字节 SeedWorld 1.0 Preview 可编程控制空间布局、物体运动轨迹、镜头与事件逻辑，仅邀企业伙伴，机器人策略增益为自家实验口径。对你：两条都还停在「演示 + 自报」阶段，与 SmartVocab 无直接关系，看点是国产厂商把 Agent 的叙事从屏幕内推向物理世界的手法。</p>
-<p>▪ 来源：https://aipolix.com/en-us/news/xiaomi-unveils-xiaomi-robotics-2-xr-2-ev-factory</p>
-<p>▪ 来源：https://www.ainewstodays.com/bytedance-seedworld-interactive-4d-world-model</p>
+<h3>阿里 Qwen-Audio-4 与 Qwen-Image-3.5 上线（1 月 1 日报道）</h3>
+<p>Qwen-Audio-4 含全双工 Live（报道价 0.039 美元/分钟）、153 语种 ASR 与 138 语种 TTS，在百炼北京及新加坡节点推出；Qwen-Image-3.5 称可经数百次编辑仍保留细节、支持 10 张参考图与透明背景。对你：全双工语音又多一个国产云端选项，与你 SmartVocab 口语练习原型的选型直接相关，但地区、付费与隐私口径仍要先核再谈接入。</p>
+<p>▪ 来源：https://jimmuji.github.io/ai-daily-digest/daily/2027-01-01.html</p>
+<p>▪ 来源：https://siahglobal.com/zh/brief/2027-01-01/</p>
 </article><article class="card">
 <div class="card-top"><span class="idx">04</span></div>
-<h3>SpaceX 被曝用 Claude 输出训练 Grok（12 月 30—31 日）</h3>
-<p>《纽约时报》报道 SpaceX 曾 covertly 用 Anthropic 模型训练 Grok，登上 Hacker News 热榜（约 473 票）；同期 Anthropic 还面临 Claude Desktop 遥测的集体诉讼与隐私质疑。对你：蒸馏边界与桌面 Agent 遥测是同一枚硬币——你自建 CLI/桥接时，模型输出的使用条款与本地遥测开关都要写进设计，而不是事后补。</p>
-<p>▪ 来源：https://malpass.co/top-ai-stories-2026-12-31/</p>
-<p>▪ 来源：https://blog.lyubo.dev/posts/ai-morning-briefing-december-31st-2026</p>
+<h3>Gemini Flash 付费价 1 月 1 日翻倍；百炼同日下线 7 个模型 ID</h3>
+<p>报道称 Gemini 3.8/3.6 Flash 标准付费档输入由 0.75 涨至 1.50 美元/百万 token、输出由 3.75 涨至 7.50 美元，Batch/Flex/Priority 同步翻倍；阿里云百炼 1 月 1 日到期下线 Kimi K2、MiniMax M2 系列共 7 个模型 ID，同日上架 qwen3.7-text-embedding。对你：你手里的 Gemini 免费层级密钥不受付费涨价直接影响，但「Flash 不再便宜」会改变很多产品的默认选型；百炼下线提醒则说明模型 ID 要当有保质期的依赖管。</p>
+<p>▪ 来源：https://www.bitdoze.com/news/2027-01-01/</p>
+<p>▪ 来源：https://www.cnesa.cn/13257.html</p>
 </article></section><section class="sec" id="agent" style="--sc:#7c3aed"><div class="sec-head"><span class="num">02</span><div class="tt"><h2>AI Agent 与开发工具</h2><span class="desc">编程工具 · Agent 框架 · 技能生态</span></div><span class="rule"></span><span class="cnt">3 条</span></div><article class="card lead">
 <div class="card-top"><span class="idx">01</span><span class="lead-k">头条</span></div>
-<h3>字节 TRAE Agent Team 支持本地运行（12 月 29 日宣布、12 月 30 日报道）：多设备、逐设备授权</h3>
-<p>无需把项目上传 GitHub，Agent Team 可直接读写本地代码与文档、调用本机工具，可同时连接多台电脑；每台设备访问权限由用户逐台授权/撤销，团队空间里本地设备仅对本人开放。对你：这正是你「笔记本 + 服务器 + 手机」多机编排的形态，逐设备授权粒度值得对照你自己的多模型 CLI 设计。</p>
-<p>▪ 来源：https://www.ithome.com/1/050/050.htm</p>
+<h3>Codex 桌面端关闭分析后仍上传 Git diff（12 月 31 日确认）</h3>
+<p>GitHub Issue #71902 实测：用户关闭本地分析与模型训练选项后，Codex 桌面端仍在每轮任务后向分析接口上传含未跟踪文件与疑似凭证的原始 Git diff；OpenAI 员工回应称是 6 月引入的独立代码路径缺陷绕过了配置检查，已禁用该功能、部署服务端丢弃并启动设置重构与审计。对你：这是「隐私开关不等于数据不出门」的实证，你自建 CLI/桥接时遥测路径要可审计、可关停，且默认不带代码内容。</p>
+<p>▪ 来源：https://siahglobal.com/zh/brief/2027-01-01/</p>
+<p>▪ 来源：https://trendcatcher.guoshaotech.com/reports/2027-01-01?lang=en</p>
 </article><article class="card">
 <div class="card-top"><span class="idx">02</span></div>
-<h3>Agent Client Protocol 注册表年末连更（12 月 29—31 日）</h3>
-<p>ACP registry 三天内更新 Mistral Vibe 3.2.10、Cursor 2026.12.29、codex-acp 2.18.1-preview.7、Kimchi 1.72.0 等条目，兼容矩阵同步刷新；同期版本追踪显示 Grok Build 1.0.124 与 Antigravity CLI 1.6.7 均在 12 月 31 日发版，Claude Code 最新稳定版仍停在 12 月 24 日的 2.1.358、Codex CLI 停在 12 月 23 日的 0.180.0。对你：ACP 正在变成「编辑器里换 Agent」的事实注册表，你的 CLI 若要被第三方编辑器接入，ACP 适配比自研协议更划算。</p>
-<p>▪ 来源：https://undercodenews.com/agent-client-protocol-registry-expands-its-ai-agent-support-with-daily-updates-across-mistral-cursor-codex-qwen-and-kimchi-video/</p>
-<p>▪ 来源：https://tesseract.dev/reports/coding-agents/</p>
+<h3>Anthropic 承认把 Claude 对话标题误发给反欺诈厂商 Sift（12 月 31 日披露）</h3>
+<p>Anthropic 称曾无意间把对话、项目与 artifact 标题（个别情况含移动端位置数据）发给 Sift，工程负责人就沟通迟缓致歉；终端版 Claude Code 不在受影响范围，桌面端需重启、网页需刷新。对你：与上一条是同一课——Agent 产品的信任面在遥测与第三方厂商清单，你的多模型 CLI 设计里这两项值得写成显式配置而非隐藏默认。</p>
+<p>▪ 来源：https://blog.lyubo.dev/posts/ai-morning-briefing-january-1st-2027</p>
+<p>▪ 来源：https://tldrkr.com/brief/ClaudeCode/2027_01_01</p>
 </article><article class="card">
 <div class="card-top"><span class="idx">03</span></div>
-<h3>Google Jules 12 月 31 日正式关停</h3>
-<p>Jules 自 11 月 11 日起只读，12 月 31 日关闭；12 月的编码 Agent 主线是把 Agent 当团队服务运营（成本、计费、沙箱管控），而非新模型。对你：云端编码 Agent 的关停风险再次实证——你把工作流押在本机 CLI 上是对的，云端只当可替换的执行面。</p>
-<p>▪ 来源：https://beevr.ai/blog/ai-coding-agent-news-december-2026</p>
-</article></section><section class="sec" id="edge" style="--sc:#e11d48"><div class="sec-head"><span class="num">03</span><div class="tt"><h2>边缘智能 / 端侧 AI</h2><span class="desc">端侧芯片 · 轻量模型 · 本地推理</span></div><span class="rule"></span><span class="cnt">4 条</span></div><article class="card lead">
+<h3>2027 编码工具计价全面重写（1 月 1 日核价报道）</h3>
+<p>Copilot 改为按 token 计的 AI Credits，ChatGPT 与 Codex 合并用量池，Claude Max/Ultra 附带平台 API 额度，Cursor 定价页跳转 Grok 订阅阶梯；另 Claude Code 的 experimental advisor 将于 1 月 5 日默认关闭。对你：订阅「补贴 重度用户」的窗口在收窄，你按 API 成本自建 CLI 的路线相对更可控，成本表记得按真实 token 而非请求数算。</p>
+<p>▪ 来源：https://ai.zsand.com/en/ai-cli-ide-agents-cost-benchmark-claude-code-cursor-antigravity/</p>
+<p>▪ 来源：https://www.cnesa.cn/13257.html</p>
+</article></section><section class="sec" id="edge" style="--sc:#e11d48"><div class="sec-head"><span class="num">03</span><div class="tt"><h2>边缘智能 / 端侧 AI</h2><span class="desc">端侧芯片 · 轻量模型 · 本地推理</span></div><span class="rule"></span><span class="cnt">3 条</span></div><article class="card lead">
 <div class="card-top"><span class="idx">01</span><span class="lead-k">头条</span></div>
-<h3>Telegram 开源 TinyASR（12 月 31 日评测）：约 60M 参数，手机/浏览器本地跑</h3>
-<p>Artificial Analysis 实测：VoxPopuli 词错率 3.3%，优于体量约 13 倍的 Whisper Large v3 Turbo（3.9%），但综合 AA-WER 7.3%、复杂场景明显落后云端旗舰。对你：60M 能进浏览器意味着 SmartVocab 口语练习的「先本地转写、再云端判分」混合链路又多一个候选，英文口语场景的词错率要自己测了才算数。</p>
-<p>▪ 来源：https://xdlkc.github.io/news/x-hot-20261231-2138500453684142512/</p>
+<h3>Nanbeige4.3-3B 跑上高通 Dragonwing NPU（12 月 31 日发布）：解码 2.7 tok/s</h3>
+<p>社区放出 W4A16 量化的 QNN 上下文二进制，在 QCS6490 板上预填充 57.69 tok/s、解码 2.70 tok/s，上下文上限 1,024 token，Apache-2.0。对你：2.7 tok/s 离聊天还远，但「3B 真在小 NPU 板上跑」与你的嵌入式背景最贴；你此前在 Kaggle 跑的 nanbeige 一系正好有了端侧参照点。</p>
+<p>▪ 来源：https://theaivibe.org/edge/a-3b-llm-reaches-a-qualcomm-dragonwing-npu-at-27-tokens-a-second-while-2027-01-01</p>
 </article><article class="card">
 <div class="card-top"><span class="idx">02</span></div>
-<h3>百度 PaddleOCR-VL-1.8 开源权重（12 月 31 日报道）</h3>
-<p>百度放出文档 OCR 视觉语言模型 PaddleOCR-VL-1.8 与矢量图模型 Unlimited-SVG，延续其 12 月小而专的开源节奏。对你：加上昨日的 MiniCPM-OCR、AtOCR 与此前的 DT-OCR，拍照批改的 OCR 兜底候选池已经够厚，下一步是拿同一批试卷图横测，而不是继续收藏模型名。</p>
-<p>▪ 来源：https://www.smartbrainsai.com/baidu-ships-paddleocr-vl-1-8-and-unlimited-svg-as-open-weight-releases/</p>
+<h3>蚂蚁 inclusionAI 开源 LLaDA3.0-Live GGUF（1 月 1 日报道）：8.1–9.4GB 本地全双工语音</h3>
+<p>中英双语边听边说模型，16kHz 流式编码器加 7.9B-A1.3B MoE，GGUF 量化后可在本地跑通全双工语音。对你：这是口语练习「本地先行」路线的又一候选，体积决定它进不了手机 App，但笔记本端原型验证够用。</p>
+<p>▪ 来源：https://siahglobal.com/zh/brief/2027-01-01/</p>
 </article><article class="card">
 <div class="card-top"><span class="idx">03</span></div>
-<h3>复旦团队 797 行无神经网络 OCR（12 月 31 日）：中文页面反超 Tesseract</h3>
-<p>岭回归 + 渲染字形、无神经网络、无运行时模型调用，35 个公开任务中 16 个胜过 Tesseract 5.3.4，中文页面 OCR 领先 16.02 分，权重文件约 57.39MB，浏览器 demo 经 Pyodide 在 Web Worker 里跑。对你：这是「规则/统计方法在窄域反杀大模型」的又一例，kaoyan_chain 判卷里格式规整的环节值得想想有没有类似的低成本确定性解法。</p>
-<p>▪ 来源：https://aiweekly.co/alerts/fudan-led-teams-797-line-ocr-beats-tesseract-on-16-of-35-tasks</p>
-</article><article class="card">
-<div class="card-top"><span class="idx">04</span></div>
-<h3>韩国三社 GPNPU 首次演示（12 月 29—31 日）：GPU+NPU 合一，量产计划 2028 年</h3>
-<p>HyperVisualAI 牵头、SiliconArts 做 GPU、NeoWine 做 NPU，共享内存的 DFC 机制在自家测试中大幅削减数据搬运；产品版 FLINT 目标 64 TOPS、5—7W、无风扇，目前只是 FPGA 原型。对你：与你嵌入式背景相关的是「共享缓存消灭搬运」这个思路本身，芯片离量产还远，不必当选型依据。</p>
-<p>▪ 来源：https://g-pc.info/archives/47247/</p>
+<h3>国产存内计算二代流片、端侧「内存墙」成 2027 主线（1 月 1 日）</h3>
+<p>《科创板日报》采访称端侧数据搬运能耗常占总能耗六至九成，存内计算在音频场景已形成规模收入，炬芯二代存内计算 SoC 已流片、可完整支持 Transformer，预计 2027 年进入客户导入。对你：与你的 STM32/传感器线相关的是判断框架——端侧选型先看搬运能耗与内存带宽，再看 TOPS。</p>
+<p>▪ 来源：https://www.aiyuanwo.cn/article/6b3727508e9f0926644fc4cb/</p>
 </article></section><section class="sec" id="kaoyan" style="--sc:#d97706"><div class="sec-head"><span class="num">04</span><div class="tt"><h2>考研资讯</h2><span class="desc">研招政策 · 报名时间线 · 报考点</span></div><span class="rule"></span><span class="cnt">1 条</span></div><article class="card lead">
 <div class="card-top"><span class="idx">01</span><span class="lead-k">头条</span></div>
 <h3>今日无重要更新（节点口径不变：成绩 2027 年 1 月底前发布）</h3>
-<p>12 月 31 日未见教育部、研招网新的研考节点公告。现有口径：教育部文件明确笔试成绩 2027 年 1 月底前发布（是上限、非定档日），研招网查分界面已更新、评卷在推进，2027 年报名 347 万人；查分按报考院校所在省份的时间执行。先休息过节，节点到了日报会记，不催任何事。</p>
-<p>▪ 来源：https://www.eol.cn/kaoshi/ky/zx/202612/t20261229_2812018.shtml</p>
+<p>1 月 1 日未见教育部、研招网新的研考节点公告。现有口径：教育部文件明确笔试成绩 2027 年 1 月底前发布（是上限、非定档日），查分按报考院校所在省份的时间执行；成绩复核窗口通常只有出分后 2—3 天，届时日报会提醒。先休息过节，不催任何事。</p>
+<p>▪ 来源：https://www.eol.cn/kaoshi/ky/zx/202612/t20261231_2812611.shtml</p>
 <p>▪ 来源：https://www.eol.cn/kaoshi/ky/zx/202612/t20261228_2811573.shtml</p>
-</article></section><section class="sec" id="macro" style="--sc:#059669"><div class="sec-head"><span class="num">05</span><div class="tt"><h2>宏观市场</h2><span class="desc">黄金 · 美股 · A 股 —— 只给数字</span></div><span class="rule"></span><span class="cnt">0 条</span></div><div class="card"><p>12 月 31 日（2026 年最后一个交易日）：A 股上证指数 3,610.97（+0.76%）、深证成指 10,497.77（+1.68%）、创业板指 2,227.20（+1.45%）、沪深 300 3,985.80（+0.89%），沪深两市成交约 1.31 万亿元；港股半日市恒生指数 22,773.48（+0.22%）、恒生科技 3,528.55（+0.09%）；美股为美东 12 月 30 日收盘：道指 49,962.51（-0.98%）、标普 500 7,331.44（-0.84%）、纳指 24,729.82（-0.83%）；现货黄金 12 月 31 日电子盘约 3,552 美元/盎司（约 +0.72%，未结算）。 - 来源：https://hot.leread.cn/2026%e5%b9%b412%e6%9c%8831%e6%97%a5-%e5%85%a8%e7%90%8324%e5%b0%8f%e6%97%b6%e6%8a%95%e8%b5%84%e7%83%ad%e7%82%b9/ - 来源：https://www.agents-quant.com/dailies/ai-finance-daily-2026-12-31/</p></div></section><section class="sec" id="github" style="--sc:#0284c7"><div class="sec-head"><span class="num">06</span><div class="tt"><h2>GitHub / 社区热点</h2><span class="desc">高星新项目 · 社区热议</span></div><span class="rule"></span><span class="cnt">1 条</span></div><div class="card"><p>*检索口径：GitHub Search API（带鉴权，近 6 周创建、按 star 排序，8 个关键词轮换；star 为 1 月 1 日晨取数）。* - <b><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">wrong-nebula/sculta</a></b> — 43,099★，1.2MB 纯 Rust 3D 建模引擎，为 AI Agent 做的 headless Blender 平替，带 CLI 与 MCP，增速仍断层第一。 - <b><a href="https://github.com/EL4CTEO/fast-anything" target="_blank" rel="noopener">EL4CTEO/fast-anything</a></b> — 8,764★，面向开发者与 AI 编程 Agent 的开源性能分析与代码优化器，近一周新进榜单前列。 - <b><a href="https://github.com/clipy-recorder/clipy" target="_blank" rel="noopener">clipy-recorder/clipy</a></b> — 6,665★，开源 AI 原生录屏：录屏加说话，Claude Code、Codex、Cursor 直接拿到转写、关键时刻与截图。 - <b><a href="https://github.com/xikhar/papercraft" target="_blank" rel="noopener">xikhar/papercraft</a></b> — 5,679★，Agent skill：用手工纸艺立体书风格做游戏、交互场景与动画。 - <b><a href="https://github.com/xikhar/pixelcore" target="_blank" rel="noopener">xikhar/pixelcore</a></b> — 4,053★，Agent Skill：做像素风游戏与动画。 - <b><a href="https://github.com/ibelick/skills" target="_blank" rel="noopener">ibelick/skills</a></b> — 3,928★，一组「用 Agent 做东西」的 skills 合集。 - <b><a href="https://github.com/DeadInternetStudios/wet-pixels" target="_blank" rel="noopener">DeadInternetStudios/wet-pixels</a></b> — 3,872★，12 月 30 日新建的像素画 Agent skill + Python 工具包，带实时 3D 光照与天气，两天冲到近 3.9k★。 - <b><a href="https://github.com/Covex-Code/covex-neuron" target="_blank" rel="noopener">Covex-Code/covex-neuron</a></b> — 3,416★，面向 AWS Trainium 的生产级 LLM 推理引擎与 NKI 内核栈，建在 vLLM 之上。 - <b><a href="https://github.com/TiElixir/blender-anything" target="_blank" rel="noopener">TiElixir/blender-anything</a></b> — 2,900★，Agent skill：手机拍一个地方，量好尺寸回 Blender 还原，猜测会标注。 - <b><a href="https://github.com/igorsyrbu/openboard" target="_blank" rel="noopener">igorsyrbu/openboard</a></b> — 2,247★，本地优先项目管理器，带 CLI 与 MCP server 给 AI Agent 用。 - <b><a href="https://github.com/mirabase/mirabase" target="_blank" rel="noopener">mirabase/mirabase</a></b> — 2,217★，开源 Agent 上下文系统：文件进、上下文出，把版本化文件、知识与长期记忆编译成 Agent 可用上下文。 - <b><a href="https://github.com/rustyardorg/rustyard" target="_blank" rel="noopener">rustyardorg/rustyard</a></b> — 2,163★，Rust 应用商店与包管理器，带 MCP server 与 REST API。 - <b><a href="https://github.com/gogoymh/ontology-anything" target="_blank" rel="noopener">gogoymh/ontology-anything</a></b> — 1,989★，把文本、PDF、图片、音视频转成带出处校验的本体结构。 - <b><a href="https://github.com/KrisWuli006/k-graph-saas" target="_blank" rel="noopener">KrisWuli006/k-graph-saas</a></b> — 1,948★，GraphRAG 企业知识库：PDF/Word/网页抽实体关系，支持跨文档溯源与 Docker 私有化部署。 - <b><a href="https://github.com/sfumato-ai/seppia" target="_blank" rel="noopener">sfumato-ai/seppia</a></b> — 1,358★，裸金属 C++20/CUDA 推理引擎，称单张 24GiB 显卡跑 Qwen4-35B-A3B 等模型达 718 tok/s、1M 上下文带视觉，零 Python（作者自报）。 - <b><a href="https://github.com/StanislavV01/pdfctx" target="_blank" rel="noopener">StanislavV01/pdfctx</a></b> — 1,206★，给 Agent 的文档检索：索引时不用 LLM、本地 MCP、约 50ms 搜索，称 FinanceBench 精度与 PageIndex 同为 97%。 - <b><a href="https://github.com/erfanzar/inferrax" target="_blank" rel="noopener">erfanzar/inferrax</a></b> — 1,157★，Rust + Metal 4.1 的 Apple Silicon LLM 推理引擎，称约 23GiB 内存跑 95B MoE。 - <b><a href="https://github.com/oy-ai/konyok" target="_blank" rel="noopener">oy-ai/konyok</a></b> — 817★，Rust 写的 Apple Silicon 本地 LLM 推理引擎，称 64 并发下超 llama.cpp 两倍，OpenAI 兼容接口。 - <b><a href="https://github.com/dyfcalid/code-any-shape" target="_blank" rel="noopener">dyfcalid/code-any-shape</a></b> — 319★，4B 视觉语言模型：一张图进、单次前向写出可在 Blender 执行的 GeoFunc 3D 程序。 - <b><a href="https://github.com/deepopen-com/daacoo" target="_blank" rel="noopener">deepopen-com/daacoo</a></b> — 210★，ESP32 上的实时语音 AI，100+ 模型经安全 WebSocket 接入，面向 AI 玩具与陪伴设备——与你的 STM32/嵌入式线最贴的一条。 - <b><a href="https://github.com/BevinV/myna-ocr" target="_blank" rel="noopener">BevinV/myna-ocr</a></b> — 76★，纯 CPU 文档解析：11M 权重，PDF 与扫描件转 HTML，含表格、LaTeX 公式与手写识别。 - <b><a href="https://github.com/wyyyy0207-ai/kaoyan-desk" target="_blank" rel="noopener">wyyyy0207-ai/kaoyan-desk</a></b> — 7★，面向 11408 考研的个人学习工作台：番茄钟、拍照整理错题、导出 A4 PDF 二刷，支持离线与自建腾讯云同步。</p></div><article class="card lead">
+</article></section><section class="sec" id="macro" style="--sc:#059669"><div class="sec-head"><span class="num">05</span><div class="tt"><h2>宏观市场</h2><span class="desc">黄金 · 美股 · A 股 —— 只给数字</span></div><span class="rule"></span><span class="cnt">0 条</span></div><div class="card"><p>1 月 1 日元旦，A 股、港股、美股均休市；最近收盘为 12 月 31 日：A 股上证指数 3,610.97（+0.76%）、深证成指 10,497.77（+1.68%）、创业板指 2,227.20（+1.45%）、沪深 300 3,985.80（+0.89%），沪深两市成交约 1.31 万亿元；美股道指 49,520.78（-0.88%）、标普 500 7,265.61（-0.90%）、纳指 24,493.17（-0.96%）；黄金期货结算约 3,584.70—3,588.90 美元/盎司（各源口径略有差异，约 +1.4% 至 +1.56%）。 - 来源：https://news.qq.com/rain/a/20261231A0A6HS00 - 来源：https://portfolio-terminal.com/markets/stock-market-close/december-31-2026</p></div></section><section class="sec" id="github" style="--sc:#0284c7"><div class="sec-head"><span class="num">06</span><div class="tt"><h2>GitHub / 社区热点</h2><span class="desc">高星新项目 · 社区热议</span></div><span class="rule"></span><span class="cnt">1 条</span></div><div class="card"><p>*检索口径：GitHub Search API（带鉴权，近 6 周创建、按 star 排序，8 个关键词轮换；star 为 1 月 2 日晨取数）。* - <b><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">wrong-nebula/sculta</a></b> — 43,683★，1.2MB 纯 Rust 3D 建模引擎，为 AI Agent 做的 headless Blender 平替，带 CLI 与 MCP，增速仍断层第一。 - <b><a href="https://github.com/clipy-recorder/clipy" target="_blank" rel="noopener">clipy-recorder/clipy</a></b> — 6,671★，开源 AI 原生录屏：录屏加说话，Claude Code、Codex、Cursor 直接拿到转写、关键时刻与截图。 - <b><a href="https://github.com/DeadInternetStudios/wet-pixels" target="_blank" rel="noopener">DeadInternetStudios/wet-pixels</a></b> — 5,287★，12 月 30 日新建的像素画 Agent skill + Python 工具包，带实时 3D 光照与天气，三天冲到 5.2k★。 - <b><a href="https://github.com/xikhar/pixelcore" target="_blank" rel="noopener">xikhar/pixelcore</a></b> — 4,120★，Agent Skill：做像素风游戏与动画。 - <b><a href="https://github.com/ibelick/skills" target="_blank" rel="noopener">ibelick/skills</a></b> — 3,945★，一组「用 Agent 做东西」的 skills 合集。 - <b><a href="https://github.com/Covex-Code/covex-neuron" target="_blank" rel="noopener">Covex-Code/covex-neuron</a></b> — 3,417★，面向 AWS Trainium 的生产级 LLM 推理引擎与 NKI 内核栈，建在 vLLM 之上。 - <b><a href="https://github.com/TiElixir/blender-anything" target="_blank" rel="noopener">TiElixir/blender-anything</a></b> — 2,924★，Agent skill：手机拍一个地方，量好尺寸回 Blender 还原，猜测会标注。 - <b><a href="https://github.com/igorsyrbu/openboard" target="_blank" rel="noopener">igorsyrbu/openboard</a></b> — 2,403★，本地优先项目管理器，带 CLI 与 MCP server 给 AI Agent 用。 - <b><a href="https://github.com/mirabase/mirabase" target="_blank" rel="noopener">mirabase/mirabase</a></b> — 2,302★，开源 Agent 上下文系统：文件进、上下文出，把版本化文件、知识与长期记忆编译成 Agent 可用上下文。 - <b><a href="https://github.com/rustyardorg/rustyard" target="_blank" rel="noopener">rustyardorg/rustyard</a></b> — 2,249★，Rust 应用商店与包管理器，带 MCP server 与 REST API。 - <b><a href="https://github.com/gogoymh/ontology-anything" target="_blank" rel="noopener">gogoymh/ontology-anything</a></b> — 2,003★，把文本、PDF、图片、音视频转成带出处校验的本体结构。 - <b><a href="https://github.com/KrisWuli006/k-graph-saas" target="_blank" rel="noopener">KrisWuli006/k-graph-saas</a></b> — 1,950★，GraphRAG 企业知识库：PDF/Word/网页抽实体关系，支持跨文档溯源与 Docker 私有化部署。 - <b><a href="https://github.com/xuliang2024/lowb" target="_blank" rel="noopener">xuliang2024/lowb</a></b> — 1,520★，AI 订阅卡网比价与 API 中转站监控雷达，聚合上千家发卡站报价与 90 天价格历史。 - <b><a href="https://github.com/sfumato-ai/seppia" target="_blank" rel="noopener">sfumato-ai/seppia</a></b> — 1,383★，裸金属 C++20/CUDA 推理引擎，称单张 24GiB 显卡跑 Qwen4-35B-A3B 等模型达 718 tok/s（作者自报）。 - <b><a href="https://github.com/StanislavV01/pdfctx" target="_blank" rel="noopener">StanislavV01/pdfctx</a></b> — 1,204★，给 Agent 的文档检索：索引时不用 LLM、本地 MCP，称 FinanceBench 精度与 PageIndex 同为 97%。 - <b><a href="https://github.com/erfanzar/inferrax" target="_blank" rel="noopener">erfanzar/inferrax</a></b> — 1,175★，Rust + Metal 的 Apple Silicon LLM 推理引擎，称约 23GiB 内存跑 95B MoE。 - <b><a href="https://github.com/oy-ai/konyok" target="_blank" rel="noopener">oy-ai/konyok</a></b> — 819★，Rust 写的 Apple Silicon 本地 LLM 推理引擎，称 64 并发下超 llama.cpp 两倍，OpenAI 兼容接口。 - <b><a href="https://github.com/dyfcalid/code-any-shape" target="_blank" rel="noopener">dyfcalid/code-any-shape</a></b> — 321★，4B 视觉语言模型：一张图进、单次前向写出可在 Blender 执行的 GeoFunc 3D 程序。 - <b><a href="https://github.com/deepopen-com/daacoo" target="_blank" rel="noopener">deepopen-com/daacoo</a></b> — 211★，ESP32 上的实时语音 AI，100+ 模型经安全 WebSocket 接入，面向 AI 玩具与陪伴设备——与你的嵌入式线最贴的一条。 - <b><a href="https://github.com/BevinV/myna-ocr" target="_blank" rel="noopener">BevinV/myna-ocr</a></b> — 77★，纯 CPU 文档解析：11M 权重，PDF 与扫描件转 HTML，含表格、LaTeX 公式与手写识别。 - <b><a href="https://github.com/wyyyy0207-ai/kaoyan-desk" target="_blank" rel="noopener">wyyyy0207-ai/kaoyan-desk</a></b> — 7★，面向 11408 考研的个人学习工作台：番茄钟、拍照整理错题、导出 A4 PDF 二刷，支持离线与自建腾讯云同步。</p></div><article class="card lead">
 <div class="card-top"><span class="idx">01</span><span class="lead-k">头条</span></div>
 <h3>社区讨论（近一周）</h3>
-<p>Hacker News 热帖是 SpaceX 用 Claude 训练 Grok 的报道（约 473 票）与「编码测试要求全盘访问权限正常吗」的信任之争（约 1,099 票）；r/LocalLLaMA 头条是 Kimi K3.2 疑似 335B MoE（约 154 条评论）与 13W/24GB 本地 AI 芯片之争（约 157 条评论），另有维基百科离线包里藏了 855 个不可见 Unicode 标签字符的提示注入被发现。</p>
-<p>▪ 来源：https://blog.lyubo.dev/posts/ai-morning-briefing-december-31st-2026</p>
-<p>▪ 来源：https://www.apexintelligence.co.uk/apex-iq/2026-12-31</p>
+<p>Hacker News 元旦头条是 Grok 5（约 790—1,202 票，各源时点不同）与 River-1-Base（约 664—1,072 票），其后是 ChatGPT/Codex 桌面端上传 diff 与 Claude Sift 遥测两起信任事件；r/LocalLLaMA 最热帖（563 条评论）争论「本地模型只在简单任务上看起来接近前沿」，LastKV 长上下文省内存方法（1,517 票、157 条评论）被谨慎围观。</p>
+<p>▪ 来源：https://blog.lyubo.dev/posts/ai-morning-briefing-january-1st-2027</p>
+<p>▪ 来源：https://www.apexintelligence.co.uk/apex-iq/2027-01-01</p>
 </article></section>
 <footer>由 Muse 每日自动生成 · 仅供学习交流<br>
 <a class="arch" href="archive.html">往期日报归档 →</a></footer>
